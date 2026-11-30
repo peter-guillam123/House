@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//House//Committee calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Affordability of the Defence Investment Plan · Public Accoun
+ ts Committee
+X-WR-TIMEZONE:Europe/London
+BEGIN:VEVENT
+UID:house-committee-event-28983@house.peter-guillam123.github.io
+DTSTAMP:20261214T153000Z
+DTSTART:20261214T153000
+DTEND:20261214T173000
+SUMMARY:Affordability of the Defence Investment Plan · Public Accounts Co
+ mmittee
+LOCATION:Physical
+DESCRIPTION:Oral evidence session\, Public Accounts Committee.\nWitnesses:
+  Jeremy Pocklington CB (Ministry of Defence)\; Aneen Blackmore (Ministry 
+ of Defence)\; Rupert Pearce (Ministry of Defence)\; Air Marshal Tim Jones
+  CBE (Ministry of Defence).\nhttps://api.parliament.uk/committees/events/
+ 28983
+URL:https://api.parliament.uk/committees/events/28983
+END:VEVENT
+END:VCALENDAR

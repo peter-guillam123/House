@@ -20,4 +20,16 @@ DESCRIPTION:Oral evidence session\, Scottish Affairs Committee.\nWitnesses
  ps://api.parliament.uk/committees/events/28087
 URL:https://api.parliament.uk/committees/events/28087
 END:VEVENT
+BEGIN:VEVENT
+UID:house-committee-event-28543@house.peter-guillam123.github.io
+DTSTAMP:20261207T093000Z
+DTSTART:20261207T093000
+DTEND:20261207T113000
+SUMMARY:The dual role of the Lord Advocate · Scottish Affairs Committee
+LOCATION:Edinburgh
+DESCRIPTION:Oral evidence session\, Scottish Affairs Committee.\nWitnesses
+ : Neil Gray MSP (Scottish Government).\nhttps://api.parliament.uk/committ
+ ees/events/28543
+URL:https://api.parliament.uk/committees/events/28543
+END:VEVENT
 END:VCALENDAR

@@ -40,7 +40,7 @@ DTSTART:20261130T153000
 DTEND:20261130T173000
 SUMMARY:BBC efficiency and transformation programme · Public Accounts Com
  mittee
-LOCATION:The Grimond Room\, Portcullis House
+LOCATION:The Wilson Room\, Portcullis House
 DESCRIPTION:Oral evidence session\, Public Accounts Committee.\nWitnesses:
   Matt Brittin (BBC)\; Bérangère Michel (BBC)\; John Curbishley (BBC).\n
  https://api.parliament.uk/committees/events/28730
@@ -68,7 +68,13 @@ DTEND:20261201T112500
 SUMMARY:To consider the Bill · Visitor Levy (England) Bill
 LOCATION:The Boothroyd Room\, Portcullis House
 DESCRIPTION:Oral evidence session\, Visitor Levy (England) Bill.\nWitnesse
- s to be announced.\nhttps://api.parliament.uk/committees/events/28854
+ s: Professor Tony Travers (London School of Economics (LSE))\; Anthony Br
+ each (Centre for Cities)\; Zoë Billingham (IPPR North)\; Sir Tristram Hu
+ nt (Victoria and Albert Museum)\; Laura Pye (National Museums Liverpool)\
+ ; Elaine Bedell OBE (Southbank Centre)\; Gareth Young (Greater London Aut
+ hority (GLA))\; Bev Craig OBE (Greater Manchester Combined Authority)\; S
+ teve Rotheram (Liverpool City Region Combined Authority).\nhttps://api.pa
+ rliament.uk/committees/events/28854
 URL:https://api.parliament.uk/committees/events/28854
 END:VEVENT
 BEGIN:VEVENT
@@ -108,7 +114,7 @@ DTSTART:20261201T100000
 DTEND:20261201T113000
 SUMMARY:Tackling Rough Sleeping · Housing\, Communities and Local Governm
  ent Committee
-LOCATION:The Thatcher Room\, Portcullis House
+LOCATION:Room 16\, Palace of Westminster
 DESCRIPTION:Oral evidence session\, Housing\, Communities and Local Govern
  ment Committee.\nWitnesses: Emma Haddad (St Mungo's)\; Jennifer Travassos
   (The Passage)\; Lucy Campbell (Single Homeless Project)\; Leigh Fontaine
@@ -138,7 +144,7 @@ DTSTAMP:20261201T101500Z
 DTSTART:20261201T101500
 DTEND:20261201T113000
 SUMMARY:Russia · Foreign Affairs Committee
-LOCATION:The Grimond Room\, Portcullis House
+LOCATION:The Thatcher Room\, Portcullis House
 DESCRIPTION:Oral evidence session\, Foreign Affairs Committee.\nWitnesses:
   Dr Chietigj Bajpaee (Chatham House)\; Dr Manu Lekunze (University of Abe
  rdeen)\; Dr Michelle Grisé (RAND Corporation)\; Dr Edward Howell (Univer
@@ -185,21 +191,31 @@ DESCRIPTION:Oral evidence session\, European Affairs Committee.\nWitnesses
  ir and Co-Convenor\, Cultural Exchange Coalition\; and Director\, PEARLE 
  (Live Performance Europe) (PEARLE (Live Performance Europe))\; Olga FitzR
  oy\, Co-Convenor\, Cultural Exchange Coalition\; and Director of Campaign
- s and Engagement\, UK Music (UK Music)\; Sarah Lee KC\, Brick Court Chamb
- ers (Brick Court Chambers)\; Daniel Csorgo\, Academic Fellow\, European P
- olicy Centre (European Policy Centre (EPC)).\nhttps://api.parliament.uk/c
- ommittees/events/28901
+ s and Engagement\, UK Music (UK Music)\; Daniel Csorgo\, Academic Fellow\
+ , European Policy Centre (European Policy Centre (EPC))\; Dr Joelle Groga
+ n\, Co-Academic Director\, Rule of Law Clinic\, CEU Democracy Institute\;
+  Visiting Senior Research Fellow\, Sutherland School of Law\, UCD (Rule o
+ f Law Clinic\, Central European University Democracy Institute).\nhttps:/
+ /api.parliament.uk/committees/events/28901
 URL:https://api.parliament.uk/committees/events/28901
 END:VEVENT
 BEGIN:VEVENT
 UID:house-committee-event-28855@house.peter-guillam123.github.io
 DTSTAMP:20261201T140000Z
 DTSTART:20261201T140000
-DTEND:20261201T170000
+DTEND:20261201T164500
 SUMMARY:Further to consider the Bill · Visitor Levy (England) Bill
 LOCATION:The Boothroyd Room\, Portcullis House
 DESCRIPTION:Oral evidence session\, Visitor Levy (England) Bill.\nWitnesse
- s to be announced.\nhttps://api.parliament.uk/committees/events/28855
+ s: David Sheen (UKHospitality)\; Paul Wilson (Federation of Small Busines
+ ses)\; Mr Eddy Leviten (Tourism Alliance)\; Aidan Jones OBE (Scout Associ
+ ation)\; Andrew Clarke (Business Travel Association)\; Louise Platt (YHA 
+ (England & Wales))\; Henri Murison MBE (Northern Powerhouse Partnership)\
+ ; Eleanor Springer (Metro Dynamics)\; Rosie Lockwood\; Elin Williamson (E
+ dinburgh City Council)\; Mrs Claire Flower (Holiday and Residential Parks
+  Association)\; Simon Palethorpe (Haven)\; Jim McMahon MP (Ministry of Ho
+ using\, Communities and Local Government).\nhttps://api.parliament.uk/com
+ mittees/events/28855
 URL:https://api.parliament.uk/committees/events/28855
 END:VEVENT
 BEGIN:VEVENT
@@ -227,8 +243,9 @@ SUMMARY:UK-US pharmaceuticals arrangement · International Agreements Comm
 LOCATION:Room 3\, Palace of Westminster
 DESCRIPTION:Oral evidence session\, International Agreements Committee.\nW
  itnesses: Mr James Frith MP (Department for Health and Social Care)\; Fio
- na Bride (Department for Health and Social Care).\nhttps://api.parliament
- .uk/committees/events/28964
+ na Bride (Department for Health and Social Care)\; Graham Floater (Depart
+ ment for Business\, Innovation\, Science and Trade).\nhttps://api.parliam
+ ent.uk/committees/events/28964
 URL:https://api.parliament.uk/committees/events/28964
 END:VEVENT
 BEGIN:VEVENT
@@ -237,7 +254,7 @@ DTSTAMP:20261201T143000Z
 DTSTART:20261201T143000
 DTEND:20261201T163000
 SUMMARY:Police reform · Home Affairs Committee
-LOCATION:The Grimond Room\, Portcullis House
+LOCATION:The Thatcher Room\, Portcullis House
 DESCRIPTION:Oral evidence session\, Home Affairs Committee.\nWitnesses: Em
  ily Spurrell (Association of Police and Crime Commissioners)\; Professor 
  Andrew Wooff (Scottish Institute for Policing Research)\; Lisa Townsend\,
@@ -267,14 +284,14 @@ DTSTART:20261201T143000
 DTEND:20261201T161500
 SUMMARY:UK trade with the EU · Business\, Innovation\, Science and Trade 
  Committee
-LOCATION:The Thatcher Room\, Portcullis House
+LOCATION:Room 8\, Palace of Westminster
 DESCRIPTION:Oral evidence session\, Business\, Innovation\, Science and Tr
  ade Committee.\nWitnesses: Sean McGuire (Confederation of British Industr
- y)\; Lucy Monks (Federation of Small Businesses)\; Paul Nowak (Trades Uni
- on Congress)\; Toby Ovens (Broughton Transport)\; Balwinder Dhoot (Food a
- nd Drink Federation)\; Gail Soutar (National Farmers' Union)\; Matthew Og
- g (Society of Motor Manufacturers and Traders)\; Peter Brennan (UK Steel)
- .\nhttps://api.parliament.uk/committees/events/28943
+ y)\; Lucy Monks (Federation of Small Businesses)\; Rosa Crawford (Trades 
+ Union Congress)\; Toby Ovens (Broughton Transport)\; Balwinder Dhoot (Foo
+ d and Drink Federation)\; Gail Soutar (National Farmers' Union)\; Matthew
+  Ogg (Society of Motor Manufacturers and Traders)\; Peter Brennan (UK Ste
+ el).\nhttps://api.parliament.uk/committees/events/28943
 URL:https://api.parliament.uk/committees/events/28943
 END:VEVENT
 BEGIN:VEVENT
@@ -359,7 +376,8 @@ LOCATION:The Thatcher Room\, Portcullis House
 DESCRIPTION:Oral evidence session\, Northern Ireland Affairs Committee.\nW
  itnesses: General Sir Peter Wall (British Army)\; General Sir Nick Parker
   (British Army)\; David Johnstone (Office of the Northern Ireland Veteran
- s Commissioner).\nhttps://api.parliament.uk/committees/events/28787
+ s Commissioner)\; Philip Barden (Devonshire Solicitors).\nhttps://api.par
+ liament.uk/committees/events/28787
 URL:https://api.parliament.uk/committees/events/28787
 END:VEVENT
 BEGIN:VEVENT
@@ -464,7 +482,7 @@ DTSTART:20261202T141500
 DTEND:20261202T163000
 SUMMARY:Reappointment of Professor David Miles CBE to the OBR's Budget Res
  ponsibility Committee · Treasury Committee
-LOCATION:The Grimond Room\, Portcullis House
+LOCATION:The Thatcher Room\, Portcullis House
 DESCRIPTION:Oral evidence session\, Treasury Committee.\nWitnesses: Profes
  sor David Miles CBE (Budget Responsibility Committee).\nhttps://api.parli
  ament.uk/committees/events/28913
@@ -507,7 +525,7 @@ DTSTART:20261202T143000
 DTEND:20261202T170000
 SUMMARY:The work of the Secretary of State for Wales · Welsh Affairs Comm
  ittee
-LOCATION:The Thatcher Room\, Portcullis House
+LOCATION:The Macmillan Room\, Portcullis House
 DESCRIPTION:Oral evidence session\, Welsh Affairs Committee.\nWitnesses: T
  he Rt Hon Stephen Kinnock MP (Wales Office)\; Anna McMorrin MP (Wales Off
  ice)\; Ciarán Hayes (Wales Office).\nhttps://api.parliament.uk/committee
@@ -535,7 +553,7 @@ DTSTART:20261203T094500
 DTEND:20261203T120000
 SUMMARY:Core Tasks of Select Committees · Liaison Sub-Committee on Core T
  asks of Select Committees
-LOCATION:The Grimond Room\, Portcullis House
+LOCATION:The Wilson Room\, Portcullis House
 DESCRIPTION:Oral evidence session\, Liaison Sub-Committee on Core Tasks of
   Select Committees.\nWitnesses: Professor Sir Geoff Mulgan (University Co
  llege London)\; Lisa James (University College London)\; Dr Hannah White 
@@ -544,6 +562,18 @@ DESCRIPTION:Oral evidence session\, Liaison Sub-Committee on Core Tasks of
   Rt Hon Sir Peter Riddell CBE\; Sir David Clementi (BBC).\nhttps://api.pa
  rliament.uk/committees/events/28573
 URL:https://api.parliament.uk/committees/events/28573
+END:VEVENT
+BEGIN:VEVENT
+UID:house-committee-event-28543@house.peter-guillam123.github.io
+DTSTAMP:20261207T093000Z
+DTSTART:20261207T093000
+DTEND:20261207T113000
+SUMMARY:The dual role of the Lord Advocate · Scottish Affairs Committee
+LOCATION:Edinburgh
+DESCRIPTION:Oral evidence session\, Scottish Affairs Committee.\nWitnesses
+ : Neil Gray MSP (Scottish Government).\nhttps://api.parliament.uk/committ
+ ees/events/28543
+URL:https://api.parliament.uk/committees/events/28543
 END:VEVENT
 BEGIN:VEVENT
 UID:house-committee-event-28955@house.peter-guillam123.github.io
@@ -571,6 +601,24 @@ DESCRIPTION:Oral evidence session\, Public Accounts Commission.\nWitnesses
  onal Audit Office)\; Hetan Shah (National Audit Office).\nhttps://api.par
  liament.uk/committees/events/28909
 URL:https://api.parliament.uk/committees/events/28909
+END:VEVENT
+BEGIN:VEVENT
+UID:house-committee-event-28979@house.peter-guillam123.github.io
+DTSTAMP:20261208T101500Z
+DTSTART:20261208T101500
+DTEND:20261208T123000
+SUMMARY:Future of UK compute in the age of AI · Science and Technology Co
+ mmittee
+LOCATION:To be confirmed
+DESCRIPTION:Oral evidence session\, Science and Technology Committee.\nWit
+ nesses: Professor Mark Parsons (EPCC\, University of Edinburgh)\; Profess
+ or Mark Wilkinson (STFC\, DiRAC HPC Facility\, University of Leicester)\;
+  Dr Richard Bailey (UK Research and Innovation (UKRI))\; Professor Peter 
+ Coveney (University College London (UCL))\; Professor Paul Calleja (Cambr
+ idge Open Zettascale Lab\, University of Cambridge\, Research Computing S
+ ervices\, University of Cambridge).\nhttps://api.parliament.uk/committees
+ /events/28979
+URL:https://api.parliament.uk/committees/events/28979
 END:VEVENT
 BEGIN:VEVENT
 UID:house-committee-event-27944@house.peter-guillam123.github.io
@@ -628,8 +676,8 @@ SUMMARY:The Online Safety Act: implementation and impact · Communications
   and Digital Committee
 LOCATION:To be confirmed
 DESCRIPTION:Oral evidence session\, Communications and Digital Committee.\
- nWitnesses to be announced.\nhttps://api.parliament.uk/committees/events/
- 28961
+ nWitnesses: Sir Ian Cheshire (Ofcom)\; Dame Melanie Dawes DCB (Ofcom).\nh
+ ttps://api.parliament.uk/committees/events/28961
 URL:https://api.parliament.uk/committees/events/28961
 END:VEVENT
 BEGIN:VEVENT
@@ -644,6 +692,20 @@ DESCRIPTION:Oral evidence session\, Public Services Committee.\nWitnesses:
  British Association of Social Workers England)\; Susannah Bowyer (Nationa
  l Children's Bureau).\nhttps://api.parliament.uk/committees/events/28707
 URL:https://api.parliament.uk/committees/events/28707
+END:VEVENT
+BEGIN:VEVENT
+UID:house-committee-event-28624@house.peter-guillam123.github.io
+DTSTAMP:20261209T142000Z
+DTSTART:20261209T142000
+DTEND:20261209T163000
+SUMMARY:The Violence Against Women and Girls Strategy · Women and Equalit
+ ies Committee
+LOCATION:Room 15\, Palace of Westminster
+DESCRIPTION:Oral evidence session\, Women and Equalities Committee.\nWitne
+ sses: Ciara Bergman (Rape Crisis)\; Bo Bottomley (Refuge)\; Sophie Mortim
+ er (Refuge Porn Helpline\, South West Grid for Learning (SWGfL)).\nhttps:
+ //api.parliament.uk/committees/events/28624
+URL:https://api.parliament.uk/committees/events/28624
 END:VEVENT
 BEGIN:VEVENT
 UID:house-committee-event-28956@house.peter-guillam123.github.io
@@ -661,6 +723,21 @@ DESCRIPTION:Oral evidence session\, Public Accounts Committee.\nWitnesses:
  Government)\; Bill Butler (Local Audit Office).\nhttps://api.parliament.u
  k/committees/events/28956
 URL:https://api.parliament.uk/committees/events/28956
+END:VEVENT
+BEGIN:VEVENT
+UID:house-committee-event-28983@house.peter-guillam123.github.io
+DTSTAMP:20261214T153000Z
+DTSTART:20261214T153000
+DTEND:20261214T173000
+SUMMARY:Affordability of the Defence Investment Plan · Public Accounts Co
+ mmittee
+LOCATION:Physical
+DESCRIPTION:Oral evidence session\, Public Accounts Committee.\nWitnesses:
+  Jeremy Pocklington CB (Ministry of Defence)\; Aneen Blackmore (Ministry 
+ of Defence)\; Rupert Pearce (Ministry of Defence)\; Air Marshal Tim Jones
+  CBE (Ministry of Defence).\nhttps://api.parliament.uk/committees/events/
+ 28983
+URL:https://api.parliament.uk/committees/events/28983
 END:VEVENT
 BEGIN:VEVENT
 UID:house-committee-event-28636@house.peter-guillam123.github.io
@@ -710,5 +787,19 @@ DESCRIPTION:Oral evidence session\, Public Services Committee.\nWitnesses:
   Josh MacAlister MP (Department for Education).\nhttps://api.parliament.u
  k/committees/events/28708
 URL:https://api.parliament.uk/committees/events/28708
+END:VEVENT
+BEGIN:VEVENT
+UID:house-committee-event-28984@house.peter-guillam123.github.io
+DTSTAMP:20261217T100000Z
+DTSTART:20261217T100000
+DTEND:20261217T120000
+SUMMARY:Reducing radicalisation: The Prevent programme · Public Accounts 
+ Committee
+LOCATION:Physical
+DESCRIPTION:Oral evidence session\, Public Accounts Committee.\nWitnesses:
+  Gareth Davies (Home Office)\; Dr Michelle Haslem (Home Office)\; Jonatha
+ n Emmett (Home Office)\; Laurence Taylor (Metropolitan Police).\nhttps://
+ api.parliament.uk/committees/events/28984
+URL:https://api.parliament.uk/committees/events/28984
 END:VEVENT
 END:VCALENDAR

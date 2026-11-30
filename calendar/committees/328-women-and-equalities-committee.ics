@@ -22,4 +22,18 @@ DESCRIPTION:Oral evidence session\, Women and Equalities Committee.\nWitne
  ment.uk/committees/events/28623
 URL:https://api.parliament.uk/committees/events/28623
 END:VEVENT
+BEGIN:VEVENT
+UID:house-committee-event-28624@house.peter-guillam123.github.io
+DTSTAMP:20261209T142000Z
+DTSTART:20261209T142000
+DTEND:20261209T163000
+SUMMARY:The Violence Against Women and Girls Strategy · Women and Equalit
+ ies Committee
+LOCATION:Room 15\, Palace of Westminster
+DESCRIPTION:Oral evidence session\, Women and Equalities Committee.\nWitne
+ sses: Ciara Bergman (Rape Crisis)\; Bo Bottomley (Refuge)\; Sophie Mortim
+ er (Refuge Porn Helpline\, South West Grid for Learning (SWGfL)).\nhttps:
+ //api.parliament.uk/committees/events/28624
+URL:https://api.parliament.uk/committees/events/28624
+END:VEVENT
 END:VCALENDAR
