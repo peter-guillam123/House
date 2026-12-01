@@ -1,7 +1,7 @@
 {
-"built": "2026-11-30",
+"built": "2026-12-01",
 "windowDays": 56,
-"sessions": 56,
+"sessions": 54,
 "all": "committees.ics",
 "committees": [
 {
@@ -163,7 +163,7 @@
 "name": "Digital, Culture, Media and Sport Committee",
 "house": "Commons",
 "file": "committees/378-digital-culture-media-and-sport-committee.ics",
-"upcoming": 1
+"upcoming": 0
 },
 {
 "id": 831,
@@ -177,7 +177,7 @@
 "name": "Draft Conversion Practices Bill (Joint Committee)",
 "house": "Joint",
 "file": "committees/851-draft-conversion-practices-bill-joint-committee.ics",
-"upcoming": 1
+"upcoming": 0
 },
 {
 "id": 175,
@@ -191,7 +191,7 @@
 "name": "Education Committee",
 "house": "Commons",
 "file": "committees/203-education-committee.ics",
-"upcoming": 1
+"upcoming": 2
 },
 {
 "id": 466,
@@ -205,7 +205,7 @@
 "name": "Energy Security and Net Zero Committee",
 "house": "Commons",
 "file": "committees/664-energy-security-and-net-zero-committee.ics",
-"upcoming": 1
+"upcoming": 2
 },
 {
 "id": 515,
@@ -276,13 +276,6 @@
 "house": "Lords",
 "file": "committees/697-financial-services-regulation-committee.ics",
 "upcoming": 1
-},
-{
-"id": 410,
-"name": "First Delegated Legislation Committee",
-"house": "Commons",
-"file": "committees/410-first-delegated-legislation-committee.ics",
-"upcoming": 0
 },
 {
 "id": 78,
@@ -436,7 +429,7 @@
 "name": "Liaison Committee (Commons)",
 "house": "Commons",
 "file": "committees/103-liaison-committee-commons.ics",
-"upcoming": 1
+"upcoming": 0
 },
 {
 "id": 187,
@@ -597,7 +590,7 @@
 "name": "Public Accounts Committee",
 "house": "Commons",
 "file": "committees/127-public-accounts-committee.ics",
-"upcoming": 5
+"upcoming": 4
 },
 {
 "id": 327,
@@ -654,13 +647,6 @@
 "house": "Commons",
 "file": "committees/136-scottish-affairs-committee.ics",
 "upcoming": 2
-},
-{
-"id": 411,
-"name": "Second Delegated Legislation Committee",
-"house": "Commons",
-"file": "committees/411-second-delegated-legislation-committee.ics",
-"upcoming": 0
 },
 {
 "id": 255,
@@ -775,13 +761,6 @@
 "upcoming": 2
 },
 {
-"id": 861,
-"name": "Visitor Levy (England) Bill: Programming Sub-Committee",
-"house": "Commons",
-"file": "committees/861-visitor-levy-england-bill-programming-sub-committee.ics",
-"upcoming": 0
-},
-{
 "id": 162,
 "name": "Welsh Affairs Committee",
 "house": "Commons",
@@ -818,12 +797,9 @@
 28623,
 28624,
 28636,
-28672,
-28673,
 28707,
 28708,
 28717,
-28730,
 28764,
 28787,
 28795,
@@ -832,6 +808,7 @@
 28855,
 28879,
 28881,
+28882,
 28888,
 28891,
 28893,
@@ -841,7 +818,6 @@
 28900,
 28901,
 28902,
-28903,
 28909,
 28911,
 28913,
@@ -859,6 +835,7 @@
 28964,
 28979,
 28983,
-28984
+28984,
+28993
 ]
 }

@@ -6,61 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:House · Committee oral evidence
 X-WR-TIMEZONE:Europe/London
 BEGIN:VEVENT
-UID:house-committee-event-28673@house.peter-guillam123.github.io
-DTSTAMP:20261130T131500Z
-DTSTART:20261130T131500
-DTEND:20261130T150000
-SUMMARY:Tourism · Digital\, Culture\, Media and Sport Committee
-LOCATION:Portrait Gallery\, Edinburgh
-DESCRIPTION:Oral evidence session\, Digital\, Culture\, Media and Sport Co
- mmittee.\nWitnesses: Neil Ellis (Edinburgh Hotels Association)\; Francesc
- a Hegyi OBE (Edinburgh International Festival)\; Tony Lankester (Edinburg
- h Festival Fringe Society)\; Marc Crothall MBE (The Scottish Tourism Alli
- ance)\; Kirsten Laing (Best Of Scotland Holidays)\; Vicki Miller (VisitSc
- otland).\nhttps://api.parliament.uk/committees/events/28673
-URL:https://api.parliament.uk/committees/events/28673
-END:VEVENT
-BEGIN:VEVENT
-UID:house-committee-event-28672@house.peter-guillam123.github.io
-DTSTAMP:20261130T143000Z
-DTSTART:20261130T143000
-DTEND:20261130T160000
-SUMMARY:The Work of the Prime Minister (Rt Hon Andy Burnham MP) · Liaison
-  Committee (Commons)
-LOCATION:The Boothroyd Room\, Portcullis House
-DESCRIPTION:Oral evidence session\, Liaison Committee (Commons).\nWitnesse
- s: Rt Hon Andy Burnham.\nhttps://api.parliament.uk/committees/events/2867
- 2
-URL:https://api.parliament.uk/committees/events/28672
-END:VEVENT
-BEGIN:VEVENT
-UID:house-committee-event-28730@house.peter-guillam123.github.io
-DTSTAMP:20261130T153000Z
-DTSTART:20261130T153000
-DTEND:20261130T173000
-SUMMARY:BBC efficiency and transformation programme · Public Accounts Com
- mittee
-LOCATION:The Wilson Room\, Portcullis House
-DESCRIPTION:Oral evidence session\, Public Accounts Committee.\nWitnesses:
-  Matt Brittin (BBC)\; Bérangère Michel (BBC)\; John Curbishley (BBC).\n
- https://api.parliament.uk/committees/events/28730
-URL:https://api.parliament.uk/committees/events/28730
-END:VEVENT
-BEGIN:VEVENT
-UID:house-committee-event-28903@house.peter-guillam123.github.io
-DTSTAMP:20261130T162000Z
-DTSTART:20261130T162000
-DTEND:20261130T180000
-SUMMARY:Draft Conversion Practices Bill · Draft Conversion Practices Bill
-  (Joint Committee)
-LOCATION:Room 3\, Palace of Westminster
-DESCRIPTION:Oral evidence session\, Draft Conversion Practices Bill (Joint
-  Committee).\nWitnesses: Aidan O'Neill KC\; Sarah Vine KC\; Robin Allen K
- C\; Professor Jonathan Herring (The University of Oxford).\nhttps://api.p
- arliament.uk/committees/events/28903
-URL:https://api.parliament.uk/committees/events/28903
-END:VEVENT
-BEGIN:VEVENT
 UID:house-committee-event-28854@house.peter-guillam123.github.io
 DTSTAMP:20261201T092500Z
 DTSTART:20261201T092500
@@ -589,6 +534,19 @@ DESCRIPTION:Oral evidence session\, Public Accounts Committee.\nWitnesses:
 URL:https://api.parliament.uk/committees/events/28955
 END:VEVENT
 BEGIN:VEVENT
+UID:house-committee-event-28882@house.peter-guillam123.github.io
+DTSTAMP:20261208T100000Z
+DTSTART:20261208T100000
+DTEND:20261208T123000
+SUMMARY:Children and Young People's Mental Health · Education Committee
+LOCATION:TBC
+DESCRIPTION:Oral evidence session\, Education Committee.\nWitnesses: Paul 
+ Waugh MP (The Department for Education)\; Alison McGovern MP (Department 
+ of Health and Social Care).\nhttps://api.parliament.uk/committees/events/
+ 28882
+URL:https://api.parliament.uk/committees/events/28882
+END:VEVENT
+BEGIN:VEVENT
 UID:house-committee-event-28909@house.peter-guillam123.github.io
 DTSTAMP:20261208T101500Z
 DTSTART:20261208T101500
@@ -666,6 +624,22 @@ LOCATION:To be confirmed
 DESCRIPTION:Oral evidence session\, Economic Affairs Committee.\nWitnesses
   to be announced.\nhttps://api.parliament.uk/committees/events/28796
 URL:https://api.parliament.uk/committees/events/28796
+END:VEVENT
+BEGIN:VEVENT
+UID:house-committee-event-28993@house.peter-guillam123.github.io
+DTSTAMP:20261209T091500Z
+DTSTART:20261209T091500
+DTEND:20261209T111500
+SUMMARY:Warm and comfortable homes · Energy Security and Net Zero Committ
+ ee
+LOCATION:tbc
+DESCRIPTION:Oral evidence session\, Energy Security and Net Zero Committee
+ .\nWitnesses: Rachel Huxley (Wellcome Trust)\; Patricia Mulvey (Chartered
+  Institute of Architectural Technologists)\; Sharmain Solomon-Ameadah (Vi
+ sion Incubator Ltd)\; Karen Barker (Citizens Advice)\; Achilleas Georgiou
+  (Mitsubishi Electric)\; Meghan Newman (Association for Decentralised Ene
+ rgy).\nhttps://api.parliament.uk/committees/events/28993
+URL:https://api.parliament.uk/committees/events/28993
 END:VEVENT
 BEGIN:VEVENT
 UID:house-committee-event-28961@house.peter-guillam123.github.io
