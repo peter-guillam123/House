@@ -6,18 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:House · Economic Affairs Committee
 X-WR-TIMEZONE:Europe/London
 BEGIN:VEVENT
-UID:house-committee-event-28795@house.peter-guillam123.github.io
-DTSTAMP:20261201T150000Z
-DTSTART:20261201T150000
-DTEND:20261201T170000
-SUMMARY:Tax reform · Economic Affairs Committee
-LOCATION:Room 2\, Palace of Westminster
-DESCRIPTION:Oral evidence session\, Economic Affairs Committee.\nWitnesses
- : Dan Neidle (Tax Policy Associates).\nhttps://api.parliament.uk/committe
- es/events/28795
-URL:https://api.parliament.uk/committees/events/28795
-END:VEVENT
-BEGIN:VEVENT
 UID:house-committee-event-28796@house.peter-guillam123.github.io
 DTSTAMP:20261208T150000Z
 DTSTART:20261208T150000
@@ -25,7 +13,10 @@ DTEND:20261208T170000
 SUMMARY:Tax reform · Economic Affairs Committee
 LOCATION:To be confirmed
 DESCRIPTION:Oral evidence session\, Economic Affairs Committee.\nWitnesses
-  to be announced.\nhttps://api.parliament.uk/committees/events/28796
+ : Prof. Arun Advani (Centre for the Analysis of Taxation)\; Chris Belfiel
+ d (Joseph Rowntree Foundation)\; Daniel Herring (Centre for Policy Studie
+ s)\; James Lawson (Adam Smith Institute).\nhttps://api.parliament.uk/comm
+ ittees/events/28796
 URL:https://api.parliament.uk/committees/events/28796
 END:VEVENT
 END:VCALENDAR

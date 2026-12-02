@@ -1,7 +1,7 @@
 {
-"built": "2026-12-01",
+"built": "2026-12-02",
 "windowDays": 56,
-"sessions": 54,
+"sessions": 45,
 "all": "committees.ics",
 "committees": [
 {
@@ -16,7 +16,7 @@
 "name": "Backbench Business Committee",
 "house": "Commons",
 "file": "committees/202-backbench-business-committee.ics",
-"upcoming": 1
+"upcoming": 0
 },
 {
 "id": 682,
@@ -37,7 +37,7 @@
 "name": "Business, Innovation, Science and Trade Committee",
 "house": "Commons",
 "file": "committees/365-business-innovation-science-and-trade-committee.ics",
-"upcoming": 1
+"upcoming": 0
 },
 {
 "id": 783,
@@ -142,7 +142,7 @@
 "name": "Defence Committee",
 "house": "Commons",
 "file": "committees/24-defence-committee.ics",
-"upcoming": 3
+"upcoming": 2
 },
 {
 "id": 343,
@@ -184,14 +184,14 @@
 "name": "Economic Affairs Committee",
 "house": "Lords",
 "file": "committees/175-economic-affairs-committee.ics",
-"upcoming": 2
+"upcoming": 1
 },
 {
 "id": 203,
 "name": "Education Committee",
 "house": "Commons",
 "file": "committees/203-education-committee.ics",
-"upcoming": 2
+"upcoming": 1
 },
 {
 "id": 466,
@@ -219,7 +219,7 @@
 "name": "Environment, Food and Rural Affairs Committee",
 "house": "Commons",
 "file": "committees/52-environment-food-and-rural-affairs-committee.ics",
-"upcoming": 1
+"upcoming": 0
 },
 {
 "id": 62,
@@ -233,14 +233,7 @@
 "name": "European Affairs Committee",
 "house": "Lords",
 "file": "committees/516-european-affairs-committee.ics",
-"upcoming": 2
-},
-{
-"id": 423,
-"name": "Fifth Delegated Legislation Committee",
-"house": "Commons",
-"file": "committees/423-fifth-delegated-legislation-committee.ics",
-"upcoming": 0
+"upcoming": 1
 },
 {
 "id": 230,
@@ -275,20 +268,13 @@
 "name": "Financial Services Regulation Committee",
 "house": "Lords",
 "file": "committees/697-financial-services-regulation-committee.ics",
-"upcoming": 1
+"upcoming": 2
 },
 {
 "id": 78,
 "name": "Foreign Affairs Committee",
 "house": "Commons",
 "file": "committees/78-foreign-affairs-committee.ics",
-"upcoming": 1
-},
-{
-"id": 422,
-"name": "Fourth Delegated Legislation Committee",
-"house": "Commons",
-"file": "committees/422-fourth-delegated-legislation-committee.ics",
 "upcoming": 0
 },
 {
@@ -310,7 +296,7 @@
 "name": "Health and Social Care Committee",
 "house": "Commons",
 "file": "committees/81-health-and-social-care-committee.ics",
-"upcoming": 1
+"upcoming": 2
 },
 {
 "id": 597,
@@ -345,7 +331,7 @@
 "name": "Home Affairs Committee",
 "house": "Commons",
 "file": "committees/83-home-affairs-committee.ics",
-"upcoming": 1
+"upcoming": 0
 },
 {
 "id": 362,
@@ -359,14 +345,14 @@
 "name": "Housing, Communities and Local Government Committee",
 "house": "Commons",
 "file": "committees/17-housing-communities-and-local-government-committee.ics",
-"upcoming": 1
+"upcoming": 0
 },
 {
 "id": 93,
 "name": "Human Rights (Joint Committee)",
 "house": "Joint",
 "file": "committees/93-human-rights-joint-committee.ics",
-"upcoming": 1
+"upcoming": 2
 },
 {
 "id": 186,
@@ -387,7 +373,7 @@
 "name": "International Agreements Committee",
 "house": "Lords",
 "file": "committees/448-international-agreements-committee.ics",
-"upcoming": 1
+"upcoming": 0
 },
 {
 "id": 98,
@@ -408,7 +394,7 @@
 "name": "International Relations and Defence Committee",
 "house": "Lords",
 "file": "committees/360-international-relations-and-defence-committee.ics",
-"upcoming": 1
+"upcoming": 2
 },
 {
 "id": 519,
@@ -520,7 +506,7 @@
 "name": "Northern Ireland Scrutiny Committee",
 "house": "Lords",
 "file": "committees/769-northern-ireland-scrutiny-committee.ics",
-"upcoming": 0
+"upcoming": 1
 },
 {
 "id": 793,
@@ -632,7 +618,7 @@
 "name": "Science and Technology Committee",
 "house": "Lords",
 "file": "committees/193-science-and-technology-committee.ics",
-"upcoming": 2
+"upcoming": 1
 },
 {
 "id": 135,
@@ -674,13 +660,6 @@
 "name": "Seventh Delegated Legislation Committee",
 "house": "Commons",
 "file": "committees/425-seventh-delegated-legislation-committee.ics",
-"upcoming": 0
-},
-{
-"id": 424,
-"name": "Sixth Delegated Legislation Committee",
-"house": "Commons",
-"file": "committees/424-sixth-delegated-legislation-committee.ics",
 "upcoming": 0
 },
 {
@@ -726,25 +705,18 @@
 "upcoming": 0
 },
 {
-"id": 421,
-"name": "Third Delegated Legislation Committee",
-"house": "Commons",
-"file": "committees/421-third-delegated-legislation-committee.ics",
-"upcoming": 0
-},
-{
 "id": 153,
 "name": "Transport Committee",
 "house": "Commons",
 "file": "committees/153-transport-committee.ics",
-"upcoming": 1
+"upcoming": 0
 },
 {
 "id": 158,
 "name": "Treasury Committee",
 "house": "Commons",
 "file": "committees/158-treasury-committee.ics",
-"upcoming": 2
+"upcoming": 3
 },
 {
 "id": 600,
@@ -758,14 +730,14 @@
 "name": "Visitor Levy (England) Bill",
 "house": "Commons",
 "file": "committees/860-visitor-levy-england-bill.ics",
-"upcoming": 2
+"upcoming": 0
 },
 {
 "id": 162,
 "name": "Welsh Affairs Committee",
 "house": "Commons",
 "file": "committees/162-welsh-affairs-committee.ics",
-"upcoming": 1
+"upcoming": 2
 },
 {
 "id": 328,
@@ -783,14 +755,12 @@
 }
 ],
 "events": [
-27668,
 27944,
 28087,
 28154,
-28274,
 28387,
+28388,
 28418,
-28436,
 28437,
 28543,
 28573,
@@ -799,24 +769,13 @@
 28636,
 28707,
 28708,
-28717,
+28742,
 28764,
 28787,
-28795,
 28796,
-28854,
-28855,
 28879,
-28881,
 28882,
-28888,
-28891,
-28893,
-28894,
 28897,
-28898,
-28900,
-28901,
 28902,
 28909,
 28911,
@@ -826,16 +785,20 @@
 28916,
 28919,
 28925,
-28934,
-28943,
 28945,
 28955,
 28956,
 28961,
-28964,
 28979,
 28983,
 28984,
-28993
+28990,
+28991,
+28993,
+28998,
+29004,
+29007,
+29008,
+29015
 ]
 }

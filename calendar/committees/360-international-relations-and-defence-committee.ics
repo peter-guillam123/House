@@ -14,8 +14,20 @@ SUMMARY:Multilateralism · International Relations and Defence Committee
 LOCATION:Room 4\, Palace of Westminster
 DESCRIPTION:Oral evidence session\, International Relations and Defence Co
  mmittee.\nWitnesses: Sam Cannicott (Alan Turing Institute)\; Stephanie If
- ayemi (Partnership on AI).\nhttps://api.parliament.uk/committees/events/2
- 8915
+ ayemi (Partnership on AI)\; Markus Anderljung (GovAI).\nhttps://api.parli
+ ament.uk/committees/events/28915
 URL:https://api.parliament.uk/committees/events/28915
+END:VEVENT
+BEGIN:VEVENT
+UID:house-committee-event-29015@house.peter-guillam123.github.io
+DTSTAMP:20261210T103000Z
+DTSTART:20261210T103000
+DTEND:20261210T123000
+SUMMARY:Multilateralism · International Relations and Defence Committee
+LOCATION:To be confirmed
+DESCRIPTION:Oral evidence session\, International Relations and Defence Co
+ mmittee.\nWitnesses to be announced.\nhttps://api.parliament.uk/committee
+ s/events/29015
+URL:https://api.parliament.uk/committees/events/29015
 END:VEVENT
 END:VCALENDAR

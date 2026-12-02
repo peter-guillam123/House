@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//House//Committee calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Insurers · Treasury Committee
+X-WR-TIMEZONE:Europe/London
+BEGIN:VEVENT
+UID:house-committee-event-28990@house.peter-guillam123.github.io
+DTSTAMP:20261208T094500Z
+DTSTART:20261208T094500
+DTEND:20261208T123000
+SUMMARY:Insurers · Treasury Committee
+LOCATION:TBC
+DESCRIPTION:Oral evidence session\, Treasury Committee.\nWitnesses: Hannah
+  Gurga (Association of British Insurers)\; Colm Holmes (Allianz UK)\; Mic
+ hael Lee (First Central Group).\nhttps://api.parliament.uk/committees/eve
+ nts/28990
+URL:https://api.parliament.uk/committees/events/28990
+END:VEVENT
+END:VCALENDAR

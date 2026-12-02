@@ -5,4 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:House · Northern Ireland Scrutiny Committee
 X-WR-TIMEZONE:Europe/London
+BEGIN:VEVENT
+UID:house-committee-event-28742@house.peter-guillam123.github.io
+DTSTAMP:20261216T100000Z
+DTSTART:20261216T100000
+DTEND:20261216T113000
+SUMMARY:Article 2 of the Protocol/Windsor Framework · Northern Ireland Sc
+ rutiny Committee
+LOCATION:To be confirmed
+DESCRIPTION:Oral evidence session\, Northern Ireland Scrutiny Committee.\n
+ Witnesses: Rt Hon Sir Chris Bryant MP (Northern Ireland Office).\nhttps:/
+ /api.parliament.uk/committees/events/28742
+URL:https://api.parliament.uk/committees/events/28742
+END:VEVENT
 END:VCALENDAR

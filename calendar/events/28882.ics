@@ -4,19 +4,21 @@ PRODID:-//House//Committee calendars//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Children and Young People's Mental Health · Education Commit
- tee
+ tee\, Health and Social Care Committee
 X-WR-TIMEZONE:Europe/London
 BEGIN:VEVENT
 UID:house-committee-event-28882@house.peter-guillam123.github.io
 DTSTAMP:20261208T100000Z
 DTSTART:20261208T100000
 DTEND:20261208T123000
-SUMMARY:Children and Young People's Mental Health · Education Committee
+SUMMARY:Children and Young People's Mental Health · Education Committee\,
+  Health and Social Care Committee
 LOCATION:TBC
-DESCRIPTION:Oral evidence session\, Education Committee.\nWitnesses: Paul 
- Waugh MP (The Department for Education)\; Alison McGovern MP (Department 
- of Health and Social Care).\nhttps://api.parliament.uk/committees/events/
- 28882
+DESCRIPTION:Oral evidence session\, Education Committee\, Health and Socia
+ l Care Committee.\nWitnesses: Paul Waugh MP (The Department for Education
+ )\; Alison McGovern MP (Department of Health and Social Care)\; Dr Nick B
+ roughton (Department for Health and Social Care).\nhttps://api.parliament
+ .uk/committees/events/28882
 URL:https://api.parliament.uk/committees/events/28882
 END:VEVENT
 END:VCALENDAR
