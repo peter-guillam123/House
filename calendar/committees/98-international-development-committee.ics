@@ -7,14 +7,15 @@ X-WR-CALNAME:House · International Development Committee
 X-WR-TIMEZONE:Europe/London
 BEGIN:VEVENT
 UID:house-committee-event-29007@house.peter-guillam123.github.io
-DTSTAMP:20261208T144500Z
-DTSTART:20261208T144500
+DTSTAMP:20261208T145000Z
+DTSTART:20261208T145000
 DTEND:20261208T161500
 SUMMARY:Rohingya refugees · International Development Committee
-LOCATION:TBC
+LOCATION:The Wilson Room\, Portcullis House
 DESCRIPTION:Oral evidence session\, International Development Committee.\n
- Witnesses to be announced.\nhttps://api.parliament.uk/committees/events/2
- 9007
+ Witnesses: Ivo Freijsen\; Leela Mulukutla (International Rescue Committee
+ )\; Dr Sharmin Sultana (BRAC).\nhttps://api.parliament.uk/committees/even
+ ts/29007
 URL:https://api.parliament.uk/committees/events/29007
 END:VEVENT
 END:VCALENDAR

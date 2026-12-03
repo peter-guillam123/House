@@ -5,4 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:House · Digital\, Culture\, Media and Sport Committee
 X-WR-TIMEZONE:Europe/London
+BEGIN:VEVENT
+UID:house-committee-event-28674@house.peter-guillam123.github.io
+DTSTAMP:20261208T110000Z
+DTSTART:20261208T110000
+DTEND:20261208T110000
+SUMMARY:Non-Disclosure Agreements · Digital\, Culture\, Media and Sport C
+ ommittee
+LOCATION:Room 16\, Palace of Westminster
+DESCRIPTION:Oral evidence session\, Digital\, Culture\, Media and Sport Co
+ mmittee.\nWitnesses: Philippa Childs (Bectu)\; Jen Smith (Creative Indust
+ ries Independent Standards Authority)\; Beth Hale\; Zelda Perkins CBE (Ca
+ n’t Buy My Silence).\nhttps://api.parliament.uk/committees/events/28674
+URL:https://api.parliament.uk/committees/events/28674
+END:VEVENT
 END:VCALENDAR

@@ -6,18 +6,18 @@ METHOD:PUBLISH
 X-WR-CALNAME:House · Northern Ireland Affairs Committee
 X-WR-TIMEZONE:Europe/London
 BEGIN:VEVENT
-UID:house-committee-event-28787@house.peter-guillam123.github.io
-DTSTAMP:20261202T093000Z
-DTSTART:20261202T093000
-DTEND:20261202T120000
-SUMMARY:The Northern Ireland Troubles Bill: Follow-up · Northern Ireland 
- Affairs Committee
-LOCATION:The Thatcher Room\, Portcullis House
+UID:house-committee-event-28788@house.peter-guillam123.github.io
+DTSTAMP:20261209T093000Z
+DTSTART:20261209T093000
+DTEND:20261209T120000
+SUMMARY:Support for ethnic minority communities in Northern Ireland · Nor
+ thern Ireland Affairs Committee
+LOCATION:The Wilson Room\, Portcullis House
 DESCRIPTION:Oral evidence session\, Northern Ireland Affairs Committee.\nW
- itnesses: General Sir Peter Wall (British Army)\; General Sir Nick Parker
-  (British Army)\; David Johnstone (Office of the Northern Ireland Veteran
- s Commissioner)\; Philip Barden (Devonshire Solicitors).\nhttps://api.par
- liament.uk/committees/events/28787
-URL:https://api.parliament.uk/committees/events/28787
+ itnesses: Dr Gillian Kane (Ulster University School of Law)\; Michaela Ra
+ fferty (Anaka Women's Collective)\; Patricia McKeown (UNISON)\; Ann Marie
+  White (The Racial Equality Subgroup).\nhttps://api.parliament.uk/committ
+ ees/events/28788
+URL:https://api.parliament.uk/committees/events/28788
 END:VEVENT
 END:VCALENDAR

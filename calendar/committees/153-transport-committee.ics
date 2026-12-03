@@ -5,4 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:House · Transport Committee
 X-WR-TIMEZONE:Europe/London
+BEGIN:VEVENT
+UID:house-committee-event-28275@house.peter-guillam123.github.io
+DTSTAMP:20261209T091500Z
+DTSTART:20261209T091500
+DTEND:20261209T120000
+SUMMARY:Road Safety Strategy · Transport Committee
+LOCATION:Room 15\, Palace of Westminster
+DESCRIPTION:Oral evidence session\, Transport Committee.\nWitnesses: Justi
+ n Madders MP (Department for Transport)\; Dr Cathy Miller (Department for
+  Transport).\nhttps://api.parliament.uk/committees/events/28275
+URL:https://api.parliament.uk/committees/events/28275
+END:VEVENT
 END:VCALENDAR

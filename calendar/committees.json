@@ -1,7 +1,7 @@
 {
-"built": "2026-12-02",
+"built": "2026-12-03",
 "windowDays": 56,
-"sessions": 45,
+"sessions": 41,
 "all": "committees.ics",
 "committees": [
 {
@@ -16,7 +16,7 @@
 "name": "Backbench Business Committee",
 "house": "Commons",
 "file": "committees/202-backbench-business-committee.ics",
-"upcoming": 0
+"upcoming": 1
 },
 {
 "id": 682,
@@ -37,7 +37,7 @@
 "name": "Business, Innovation, Science and Trade Committee",
 "house": "Commons",
 "file": "committees/365-business-innovation-science-and-trade-committee.ics",
-"upcoming": 0
+"upcoming": 1
 },
 {
 "id": 783,
@@ -128,7 +128,7 @@
 "name": "Constitution Committee",
 "house": "Lords",
 "file": "committees/172-constitution-committee.ics",
-"upcoming": 1
+"upcoming": 0
 },
 {
 "id": 438,
@@ -163,7 +163,7 @@
 "name": "Digital, Culture, Media and Sport Committee",
 "house": "Commons",
 "file": "committees/378-digital-culture-media-and-sport-committee.ics",
-"upcoming": 0
+"upcoming": 1
 },
 {
 "id": 831,
@@ -194,18 +194,11 @@
 "upcoming": 1
 },
 {
-"id": 466,
-"name": "Eighth Delegated Legislation Committee",
-"house": "Commons",
-"file": "committees/466-eighth-delegated-legislation-committee.ics",
-"upcoming": 0
-},
-{
 "id": 664,
 "name": "Energy Security and Net Zero Committee",
 "house": "Commons",
 "file": "committees/664-energy-security-and-net-zero-committee.ics",
-"upcoming": 2
+"upcoming": 1
 },
 {
 "id": 515,
@@ -226,7 +219,7 @@
 "name": "Environmental Audit Committee",
 "house": "Commons",
 "file": "committees/62-environmental-audit-committee.ics",
-"upcoming": 1
+"upcoming": 0
 },
 {
 "id": 516,
@@ -268,7 +261,14 @@
 "name": "Financial Services Regulation Committee",
 "house": "Lords",
 "file": "committees/697-financial-services-regulation-committee.ics",
-"upcoming": 2
+"upcoming": 1
+},
+{
+"id": 410,
+"name": "First Delegated Legislation Committee",
+"house": "Commons",
+"file": "committees/410-first-delegated-legislation-committee.ics",
+"upcoming": 0
 },
 {
 "id": 78,
@@ -296,7 +296,7 @@
 "name": "Health and Social Care Committee",
 "house": "Commons",
 "file": "committees/81-health-and-social-care-committee.ics",
-"upcoming": 2
+"upcoming": 1
 },
 {
 "id": 597,
@@ -331,7 +331,7 @@
 "name": "Home Affairs Committee",
 "house": "Commons",
 "file": "committees/83-home-affairs-committee.ics",
-"upcoming": 0
+"upcoming": 1
 },
 {
 "id": 362,
@@ -352,7 +352,7 @@
 "name": "Human Rights (Joint Committee)",
 "house": "Joint",
 "file": "committees/93-human-rights-joint-committee.ics",
-"upcoming": 2
+"upcoming": 1
 },
 {
 "id": 186,
@@ -394,7 +394,7 @@
 "name": "International Relations and Defence Committee",
 "house": "Lords",
 "file": "committees/360-international-relations-and-defence-committee.ics",
-"upcoming": 2
+"upcoming": 1
 },
 {
 "id": 519,
@@ -408,7 +408,7 @@
 "name": "Justice Committee",
 "house": "Commons",
 "file": "committees/102-justice-committee.ics",
-"upcoming": 0
+"upcoming": 1
 },
 {
 "id": 103,
@@ -471,7 +471,7 @@
 "name": "National Policy Statement for Data Centres Committee",
 "house": "Commons",
 "file": "committees/862-national-policy-statement-for-data-centres-committee.ics",
-"upcoming": 0
+"upcoming": 1
 },
 {
 "id": 832,
@@ -485,13 +485,6 @@
 "name": "National Security Strategy (Joint Committee)",
 "house": "Joint",
 "file": "committees/111-national-security-strategy-joint-committee.ics",
-"upcoming": 0
-},
-{
-"id": 467,
-"name": "Ninth Delegated Legislation Committee",
-"house": "Commons",
-"file": "committees/467-ninth-delegated-legislation-committee.ics",
 "upcoming": 0
 },
 {
@@ -583,14 +576,14 @@
 "name": "Public Administration and Constitutional Affairs Committee",
 "house": "Commons",
 "file": "committees/327-public-administration-and-constitutional-affairs-committee.ics",
-"upcoming": 0
+"upcoming": 1
 },
 {
 "id": 430,
 "name": "Public Services Committee",
 "house": "Lords",
 "file": "committees/430-public-services-committee.ics",
-"upcoming": 3
+"upcoming": 2
 },
 {
 "id": 652,
@@ -625,7 +618,7 @@
 "name": "Science and Technology Committee (Commons)",
 "house": "Commons",
 "file": "committees/135-science-and-technology-committee-commons.ics",
-"upcoming": 1
+"upcoming": 0
 },
 {
 "id": 136,
@@ -633,6 +626,13 @@
 "house": "Commons",
 "file": "committees/136-scottish-affairs-committee.ics",
 "upcoming": 2
+},
+{
+"id": 411,
+"name": "Second Delegated Legislation Committee",
+"house": "Commons",
+"file": "committees/411-second-delegated-legislation-committee.ics",
+"upcoming": 0
 },
 {
 "id": 255,
@@ -653,13 +653,6 @@
 "name": "Services Committee",
 "house": "Lords",
 "file": "committees/363-services-committee.ics",
-"upcoming": 0
-},
-{
-"id": 425,
-"name": "Seventh Delegated Legislation Committee",
-"house": "Commons",
-"file": "committees/425-seventh-delegated-legislation-committee.ics",
 "upcoming": 0
 },
 {
@@ -705,18 +698,25 @@
 "upcoming": 0
 },
 {
+"id": 421,
+"name": "Third Delegated Legislation Committee",
+"house": "Commons",
+"file": "committees/421-third-delegated-legislation-committee.ics",
+"upcoming": 0
+},
+{
 "id": 153,
 "name": "Transport Committee",
 "house": "Commons",
 "file": "committees/153-transport-committee.ics",
-"upcoming": 0
+"upcoming": 1
 },
 {
 "id": 158,
 "name": "Treasury Committee",
 "house": "Commons",
 "file": "committees/158-treasury-committee.ics",
-"upcoming": 3
+"upcoming": 2
 },
 {
 "id": 600,
@@ -737,14 +737,14 @@
 "name": "Welsh Affairs Committee",
 "house": "Commons",
 "file": "committees/162-welsh-affairs-committee.ics",
-"upcoming": 2
+"upcoming": 1
 },
 {
 "id": 328,
 "name": "Women and Equalities Committee",
 "house": "Commons",
 "file": "committees/328-women-and-equalities-committee.ics",
-"upcoming": 2
+"upcoming": 1
 },
 {
 "id": 164,
@@ -755,43 +755,39 @@
 }
 ],
 "events": [
+27669,
 27944,
-28087,
-28154,
-28387,
+28275,
 28388,
-28418,
 28437,
 28543,
+28544,
 28573,
-28623,
 28624,
 28636,
+28674,
 28707,
 28708,
 28742,
 28764,
-28787,
+28788,
 28796,
-28879,
 28882,
-28897,
 28902,
 28909,
 28911,
-28913,
-28914,
-28915,
-28916,
-28919,
-28925,
-28945,
+28931,
+28940,
+28946,
 28955,
 28956,
+28960,
 28961,
+28978,
 28979,
 28983,
 28984,
+28988,
 28990,
 28991,
 28993,
@@ -799,6 +795,6 @@
 29004,
 29007,
 29008,
-29015
+29024
 ]
 }
