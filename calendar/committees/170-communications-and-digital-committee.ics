@@ -18,4 +18,17 @@ DESCRIPTION:Oral evidence session\, Communications and Digital Committee.\
  ttps://api.parliament.uk/committees/events/28961
 URL:https://api.parliament.uk/committees/events/28961
 END:VEVENT
+BEGIN:VEVENT
+UID:house-committee-event-29035@house.peter-guillam123.github.io
+DTSTAMP:20270112T143000Z
+DTSTART:20270112T143000
+DTEND:20270112T160000
+SUMMARY:The Online Safety Act: implementation and impact · Communications
+  and Digital Committee
+LOCATION:To be confirmed
+DESCRIPTION:Oral evidence session\, Communications and Digital Committee.\
+ nWitnesses to be announced.\nhttps://api.parliament.uk/committees/events/
+ 29035
+URL:https://api.parliament.uk/committees/events/29035
+END:VEVENT
 END:VCALENDAR

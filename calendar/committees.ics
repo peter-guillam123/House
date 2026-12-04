@@ -102,8 +102,8 @@ URL:https://api.parliament.uk/committees/events/29006
 END:VEVENT
 BEGIN:VEVENT
 UID:house-committee-event-28909@house.peter-guillam123.github.io
-DTSTAMP:20261208T101500Z
-DTSTART:20261208T101500
+DTSTAMP:20261208T101000Z
+DTSTART:20261208T101000
 DTEND:20261208T110000
 SUMMARY:NAO Board appointments · Public Accounts Commission
 LOCATION:Room 6\, Palace of Westminster
@@ -361,10 +361,11 @@ SUMMARY:Overnight Visitor Levy · Housing\, Communities and Local Governme
 LOCATION:The Grimond Room\, Portcullis House
 DESCRIPTION:Oral evidence session\, Housing\, Communities and Local Govern
  ment Committee.\nWitnesses: Helen Godwin (West of England Combined Author
- ity)\; Councillor Stephen Cowan (London Councils)\; Luke Impett (Airbnb)\
- ; Kate Nicholls (UK Hospitality)\; Owen Hazell (Cornwall Chamber of Comme
- rce)\; Elin Williamson (Edinburgh City Council)\; Councillor Jennifer Bur
- ch (Cardiff Council).\nhttps://api.parliament.uk/committees/events/28962
+ ity)\; Councillor Stephen Cowan (London Councils)\; Kirsty McLean (Liverp
+ ool City Region Combined Authority)\; Luke Impett (Airbnb)\; Kate Nicholl
+ s (UK Hospitality)\; Owen Hazell (Cornwall Chamber of Commerce)\; Elin Wi
+ lliamson (Edinburgh City Council)\; Councillor Jennifer Burch (Cardiff Co
+ uncil).\nhttps://api.parliament.uk/committees/events/28962
 URL:https://api.parliament.uk/committees/events/28962
 END:VEVENT
 BEGIN:VEVENT
@@ -444,8 +445,8 @@ SUMMARY:The violence against women and girls strategy · Women and Equalit
 LOCATION:Room 15\, Palace of Westminster
 DESCRIPTION:Oral evidence session\, Women and Equalities Committee.\nWitne
  sses: Ciara Bergman (Rape Crisis)\; Bo Bottomley (Refuge)\; Sophie Mortim
- er (Refuge Porn Helpline\, South West Grid for Learning (SWGfL)).\nhttps:
- //api.parliament.uk/committees/events/28624
+ er (Revenge Porn Helpline).\nhttps://api.parliament.uk/committees/events/
+ 28624
 URL:https://api.parliament.uk/committees/events/28624
 END:VEVENT
 BEGIN:VEVENT
@@ -528,8 +529,9 @@ SUMMARY:Article 2 of the Protocol/Windsor Framework · Northern Ireland Sc
  rutiny Committee
 LOCATION:To be confirmed
 DESCRIPTION:Oral evidence session\, Northern Ireland Scrutiny Committee.\n
- Witnesses: Rt Hon Sir Chris Bryant MP (Northern Ireland Office).\nhttps:/
- /api.parliament.uk/committees/events/28742
+ Witnesses: Rt Hon Sir Chris Bryant MP (Northern Ireland Office)\; Fleur J
+ ohnson (Cabinet Office).\nhttps://api.parliament.uk/committees/events/287
+ 42
 URL:https://api.parliament.uk/committees/events/28742
 END:VEVENT
 BEGIN:VEVENT
@@ -594,5 +596,18 @@ LOCATION:TBC
 DESCRIPTION:Oral evidence session\, Built Environment Committee.\nWitnesse
  s to be announced.\nhttps://api.parliament.uk/committees/events/29004
 URL:https://api.parliament.uk/committees/events/29004
+END:VEVENT
+BEGIN:VEVENT
+UID:house-committee-event-29035@house.peter-guillam123.github.io
+DTSTAMP:20270112T143000Z
+DTSTART:20270112T143000
+DTEND:20270112T160000
+SUMMARY:The Online Safety Act: implementation and impact · Communications
+  and Digital Committee
+LOCATION:To be confirmed
+DESCRIPTION:Oral evidence session\, Communications and Digital Committee.\
+ nWitnesses to be announced.\nhttps://api.parliament.uk/committees/events/
+ 29035
+URL:https://api.parliament.uk/committees/events/29035
 END:VEVENT
 END:VCALENDAR

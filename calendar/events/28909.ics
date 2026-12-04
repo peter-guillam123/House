@@ -7,8 +7,8 @@ X-WR-CALNAME:NAO Board appointments · Public Accounts Commission
 X-WR-TIMEZONE:Europe/London
 BEGIN:VEVENT
 UID:house-committee-event-28909@house.peter-guillam123.github.io
-DTSTAMP:20261208T101500Z
-DTSTART:20261208T101500
+DTSTAMP:20261208T101000Z
+DTSTART:20261208T101000
 DTEND:20261208T110000
 SUMMARY:NAO Board appointments · Public Accounts Commission
 LOCATION:Room 6\, Palace of Westminster

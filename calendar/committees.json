@@ -1,7 +1,7 @@
 {
 "built": "2026-12-04",
 "windowDays": 56,
-"sessions": 42,
+"sessions": 43,
 "all": "committees.ics",
 "committees": [
 {
@@ -107,7 +107,7 @@
 "name": "Communications and Digital Committee",
 "house": "Lords",
 "file": "committees/170-communications-and-digital-committee.ics",
-"upcoming": 1
+"upcoming": 2
 },
 {
 "id": 402,
@@ -789,6 +789,7 @@
 29006,
 29007,
 29008,
-29024
+29024,
+29035
 ]
 }
