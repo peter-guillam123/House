@@ -6,23 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:House · Committee oral evidence
 X-WR-TIMEZONE:Europe/London
 BEGIN:VEVENT
-UID:house-committee-event-28573@house.peter-guillam123.github.io
-DTSTAMP:20261203T094500Z
-DTSTART:20261203T094500
-DTEND:20261203T120000
-SUMMARY:Core Tasks of Select Committees · Liaison Sub-Committee on Core T
- asks of Select Committees
-LOCATION:The Wilson Room\, Portcullis House
-DESCRIPTION:Oral evidence session\, Liaison Sub-Committee on Core Tasks of
-  Select Committees.\nWitnesses: Professor Sir Geoff Mulgan (University Co
- llege London)\; Lisa James (University College London)\; Dr Hannah White 
- OBE (Institute for Government)\; Sam Freedman (Institute for Government)\
- ; Fiona Cannon OBE (Office of the Commissioner for Public Appointments)\;
-  Rt Hon Sir Peter Riddell CBE\; Sir David Clementi (BBC).\nhttps://api.pa
- rliament.uk/committees/events/28573
-URL:https://api.parliament.uk/committees/events/28573
-END:VEVENT
-BEGIN:VEVENT
 UID:house-committee-event-28543@house.peter-guillam123.github.io
 DTSTAMP:20261207T093000Z
 DTSTART:20261207T093000
@@ -30,8 +13,10 @@ DTEND:20261207T113000
 SUMMARY:The dual role of the Lord Advocate · Scottish Affairs Committee
 LOCATION:Edinburgh
 DESCRIPTION:Oral evidence session\, Scottish Affairs Committee.\nWitnesses
- : Neil Gray MSP (Scottish Government)\; The Rt Hon Dorothy Bain KC (Scott
- ish Government).\nhttps://api.parliament.uk/committees/events/28543
+ : Neil Gray MSP (Scottish Government)\; Graham Fisher (Scottish Governmen
+ t)\; Heather Reece Wells (Scottish Government)\; The Rt Hon Dorothy Bain 
+ KC (Scottish Government).\nhttps://api.parliament.uk/committees/events/28
+ 543
 URL:https://api.parliament.uk/committees/events/28543
 END:VEVENT
 BEGIN:VEVENT
@@ -52,8 +37,8 @@ UID:house-committee-event-28940@house.peter-guillam123.github.io
 DTSTAMP:20261207T160000Z
 DTSTART:20261207T160000
 DTEND:20261207T180000
-SUMMARY:Scrutiny of the draft National Policy Statement on Data Centres ·
-  National Policy Statement for Data Centres Committee
+SUMMARY:Scrutiny of the draft National Policy Statement for Data Centres 
+ · National Policy Statement for Data Centres Committee
 LOCATION:The Boothroyd Room\, Portcullis House
 DESCRIPTION:Oral evidence session\, National Policy Statement for Data Cen
  tres Committee.\nWitnesses: Matthew Evans (techUK)\; Sam Robinson (Social
@@ -96,11 +81,24 @@ SUMMARY:Children and Young People's Mental Health · Education Committee\,
   Health and Social Care Committee
 LOCATION:The Boothroyd Room\, Portcullis House
 DESCRIPTION:Oral evidence session\, Education Committee\, Health and Socia
- l Care Committee.\nWitnesses: Paul Waugh MP (The Department for Education
- )\; Alison McGovern MP (Department of Health and Social Care)\; Dr Nick B
- roughton (Department for Health and Social Care).\nhttps://api.parliament
- .uk/committees/events/28882
+ l Care Committee.\nWitnesses: Paul Waugh MP (Department for Education)\; 
+ Alison McGovern MP (Department of Health and Social Care)\; Dr Nick Broug
+ hton (Department of Health and Social Care)\; Matthew Hopkinson (Departme
+ nt for Education).\nhttps://api.parliament.uk/committees/events/28882
 URL:https://api.parliament.uk/committees/events/28882
+END:VEVENT
+BEGIN:VEVENT
+UID:house-committee-event-29006@house.peter-guillam123.github.io
+DTSTAMP:20261208T100000Z
+DTSTART:20261208T100000
+DTEND:20261208T113000
+SUMMARY:Building safety and developer accountability · Housing\, Communit
+ ies and Local Government Committee
+LOCATION:The Grimond Room\, Portcullis House
+DESCRIPTION:Oral evidence session\, Housing\, Communities and Local Govern
+ ment Committee.\nWitnesses: Eli Dias (Galliard Homes)\; David Hirschfield
+  (Galliard Homes).\nhttps://api.parliament.uk/committees/events/29006
+URL:https://api.parliament.uk/committees/events/29006
 END:VEVENT
 BEGIN:VEVENT
 UID:house-committee-event-28909@house.peter-guillam123.github.io
@@ -111,9 +109,9 @@ SUMMARY:NAO Board appointments · Public Accounts Commission
 LOCATION:Room 6\, Palace of Westminster
 DESCRIPTION:Oral evidence session\, Public Accounts Commission.\nWitnesses
  : Dame Fiona Reynolds DBE (National Audit Office)\; Michael Jary (Nationa
- l Audit Office)\; Lynn Pamment (National Audit Office)\; Shona Dunn (Nati
- onal Audit Office)\; Hetan Shah (National Audit Office).\nhttps://api.par
- liament.uk/committees/events/28909
+ l Audit Office)\; Hetan Shah (National Audit Office)\; Lynn Pamment CBE (
+ National Audit Office)\; Shona Dunn CB (National Audit Office).\nhttps://
+ api.parliament.uk/committees/events/28909
 URL:https://api.parliament.uk/committees/events/28909
 END:VEVENT
 BEGIN:VEVENT
@@ -127,11 +125,11 @@ LOCATION:Room 2\, Palace of Westminster
 DESCRIPTION:Oral evidence session\, Science and Technology Committee.\nWit
  nesses: Professor Mark Parsons (EPCC\, University of Edinburgh)\; Profess
  or Mark Wilkinson (STFC\, DiRAC HPC Facility\, University of Leicester)\;
-  Dr Richard Bailey (UK Research and Innovation (UKRI))\; Professor Peter 
- Coveney (University College London (UCL))\; Dr Paul Calleja (Cambridge Op
- en Zettascale Lab\, University of Cambridge\, Research Computing Services
- \, University of Cambridge).\nhttps://api.parliament.uk/committees/events
- /28979
+  Dr Richard Bailey (UK Research and Innovation (UKRI))\; Dr Paul Calleja 
+ (Cambridge Open Zettascale Lab\, University of Cambridge\, Research Compu
+ ting Services\, University of Cambridge)\; Professor Peter Coveney (The C
+ entre for Computational Science\, University College London (UCL)).\nhttp
+ s://api.parliament.uk/committees/events/28979
 URL:https://api.parliament.uk/committees/events/28979
 END:VEVENT
 BEGIN:VEVENT
@@ -155,8 +153,10 @@ DTEND:20261208T123000
 SUMMARY:The UK's Article 3 obligations and the Defence Readiness Bill · D
  efence Committee
 LOCATION:The Wilson Room\, Portcullis House
-DESCRIPTION:Oral evidence session\, Defence Committee.\nWitnesses to be an
- nounced.\nhttps://api.parliament.uk/committees/events/28437
+DESCRIPTION:Oral evidence session\, Defence Committee.\nWitnesses: Paul Ma
+ son (University of Exeter Defence\, Security & Resilience Network)\; Dr R
+ owan Allport (The Human Security Centre).\nhttps://api.parliament.uk/comm
+ ittees/events/28437
 URL:https://api.parliament.uk/committees/events/28437
 END:VEVENT
 BEGIN:VEVENT
@@ -166,7 +166,7 @@ DTSTART:20261208T110000
 DTEND:20261208T110000
 SUMMARY:Non-Disclosure Agreements · Digital\, Culture\, Media and Sport C
  ommittee
-LOCATION:Room 16\, Palace of Westminster
+LOCATION:The Macmillan Room\, Portcullis House
 DESCRIPTION:Oral evidence session\, Digital\, Culture\, Media and Sport Co
  mmittee.\nWitnesses: Philippa Childs (Bectu)\; Jen Smith (Creative Indust
  ries Independent Standards Authority)\; Beth Hale\; Zelda Perkins CBE (Ca
@@ -229,23 +229,26 @@ DESCRIPTION:Oral evidence session\, Business\, Innovation\, Science and Tr
  ade Committee.\nWitnesses: James Stephens (DHL)\; Søren Nikolajsen (NatW
  est Commercial and Institutional)\; Jaya Vohra (Barclays)\; Linda Middlet
  on-Jones (International Trade Matters)\; Tom Fussell (BBC Studios)\; Mona
-  Lotten (British Council)\; Tom Kiehl (UK Music)\; The Lord Sarwar (Depar
- tment for Business\, Innovation\, Science and Trade)\; Tim Reid (UK Expor
- t Finance)\; Isobel Stephen (Department for Business\, Innovation\, Scien
- ce and Trade).\nhttps://api.parliament.uk/committees/events/28960
+  Lotten (British Council)\; Tom Kiehl (UK Music)\; Martin Kent (Departmen
+ t for Business\, Innovation\, Science and Trade)\; Alan Gogbashian (Depar
+ tment for Business\, Innovation\, Science and Trade)\; Jaya Choraria (Dep
+ artment for Business\, Innovation\, Science and Trade)\; The Lord Sarwar 
+ (Department for Business\, Innovation\, Science and Trade)\; Tim Reid (UK
+  Export Finance)\; Isobel Stephen (Department for Business\, Innovation\,
+  Science and Trade).\nhttps://api.parliament.uk/committees/events/28960
 URL:https://api.parliament.uk/committees/events/28960
 END:VEVENT
 BEGIN:VEVENT
 UID:house-committee-event-29007@house.peter-guillam123.github.io
-DTSTAMP:20261208T145000Z
-DTSTART:20261208T145000
+DTSTAMP:20261208T144000Z
+DTSTART:20261208T144000
 DTEND:20261208T161500
 SUMMARY:Rohingya refugees · International Development Committee
 LOCATION:The Wilson Room\, Portcullis House
 DESCRIPTION:Oral evidence session\, International Development Committee.\n
  Witnesses: Ivo Freijsen\; Leela Mulukutla (International Rescue Committee
- )\; Dr Sharmin Sultana (BRAC).\nhttps://api.parliament.uk/committees/even
- ts/29007
+ )\; Dr Sharmin Sultana (BRAC)\; Mr Tun Khin (Burmese Rohingya Organisatio
+ n UK).\nhttps://api.parliament.uk/committees/events/29007
 URL:https://api.parliament.uk/committees/events/29007
 END:VEVENT
 BEGIN:VEVENT
@@ -311,8 +314,8 @@ SUMMARY:The work of the department · Scottish Affairs Committee
 LOCATION:Room 16\, Palace of Westminster
 DESCRIPTION:Oral evidence session\, Scottish Affairs Committee.\nWitnesses
  : Rt Hon Douglas Alexander MP (Scotland Office)\; Fiona Mettam (Scotland 
- Office)\; The Baroness Smith of Cluny KC (Office of the Advocate General 
- for Scotland)\; Melanie Ward MP (Scotland Office).\nhttps://api.parliamen
+ Office)\; Melanie Ward MP (Scotland Office)\; The Baroness Smith of Cluny
+  KC (Office of the Advocate General for Scotland).\nhttps://api.parliamen
  t.uk/committees/events/28544
 URL:https://api.parliament.uk/committees/events/28544
 END:VEVENT
@@ -326,9 +329,10 @@ SUMMARY:Support for ethnic minority communities in Northern Ireland · Nor
 LOCATION:The Wilson Room\, Portcullis House
 DESCRIPTION:Oral evidence session\, Northern Ireland Affairs Committee.\nW
  itnesses: Dr Gillian Kane (Ulster University School of Law)\; Michaela Ra
- fferty (Anaka Women's Collective)\; Patricia McKeown (UNISON)\; Ann Marie
-  White (The Racial Equality Subgroup).\nhttps://api.parliament.uk/committ
- ees/events/28788
+ fferty (Anaka Women's Collective)\; Patricia McKeown (UNISON)\; Twasul Mo
+ hammed (Anaka Women's Collective)\; Ann Marie White (The Racial Equality 
+ Subgroup)\; Takura Donald Makoni (The Racial Equality Subgroup).\nhttps:/
+ /api.parliament.uk/committees/events/28788
 URL:https://api.parliament.uk/committees/events/28788
 END:VEVENT
 BEGIN:VEVENT
@@ -341,10 +345,27 @@ SUMMARY:Making PIP fit for purpose: The Timms Review · Work and Pensions
 LOCATION:Room 6\, Palace of Westminster
 DESCRIPTION:Oral evidence session\, Work and Pensions Committee.\nWitnesse
  s: Frankie Bowyer (Scope)\; Sam Thomas (Trussell)\; Rick Burgess (Greater
-  Manchester Coalition of Disabled People)\; Tom Waters (Institute for Fis
- cal Studies)\; Louise Murphy (Resolution Foundation).\nhttps://api.parlia
- ment.uk/committees/events/28988
+  Manchester Coalition of Disabled People)\; Sophia Kleanthous (Disability
+  Rights UK)\; Tom Waters (Institute for Fiscal Studies)\; Louise Murphy (
+ Resolution Foundation).\nhttps://api.parliament.uk/committees/events/2898
+ 8
 URL:https://api.parliament.uk/committees/events/28988
+END:VEVENT
+BEGIN:VEVENT
+UID:house-committee-event-28962@house.peter-guillam123.github.io
+DTSTAMP:20261209T100000Z
+DTSTART:20261209T100000
+DTEND:20261209T113000
+SUMMARY:Overnight Visitor Levy · Housing\, Communities and Local Governme
+ nt Committee
+LOCATION:The Grimond Room\, Portcullis House
+DESCRIPTION:Oral evidence session\, Housing\, Communities and Local Govern
+ ment Committee.\nWitnesses: Helen Godwin (West of England Combined Author
+ ity)\; Councillor Stephen Cowan (London Councils)\; Luke Impett (Airbnb)\
+ ; Kate Nicholls (UK Hospitality)\; Owen Hazell (Cornwall Chamber of Comme
+ rce)\; Elin Williamson (Edinburgh City Council)\; Councillor Jennifer Bur
+ ch (Cardiff Council).\nhttps://api.parliament.uk/committees/events/28962
+URL:https://api.parliament.uk/committees/events/28962
 END:VEVENT
 BEGIN:VEVENT
 UID:house-committee-event-28998@house.peter-guillam123.github.io
@@ -383,8 +404,8 @@ SUMMARY:Children’s social care · Public Services Committee
 LOCATION:Room 3\, Palace of Westminster
 DESCRIPTION:Oral evidence session\, Public Services Committee.\nWitnesses:
   Emmanuel Akpan-Inwang (The Lighthouse Pedagogy Trust)\; Shantel Thomas (
- British Association of Social Workers England)\; Susannah Bowyer (Nationa
- l Children's Bureau).\nhttps://api.parliament.uk/committees/events/28707
+ British Association of Social Workers England)\; Susannah Bowyer (Researc
+ h in Practice).\nhttps://api.parliament.uk/committees/events/28707
 URL:https://api.parliament.uk/committees/events/28707
 END:VEVENT
 BEGIN:VEVENT
@@ -418,7 +439,7 @@ UID:house-committee-event-28624@house.peter-guillam123.github.io
 DTSTAMP:20261209T142000Z
 DTSTART:20261209T142000
 DTEND:20261209T163000
-SUMMARY:The Violence Against Women and Girls Strategy · Women and Equalit
+SUMMARY:The violence against women and girls strategy · Women and Equalit
  ies Committee
 LOCATION:Room 15\, Palace of Westminster
 DESCRIPTION:Oral evidence session\, Women and Equalities Committee.\nWitne
@@ -450,13 +471,13 @@ DTEND:20261210T123000
 SUMMARY:Whole of Government Accounts 2024-25 · Public Accounts Committee
 LOCATION:The Grimond Room\, Portcullis House
 DESCRIPTION:Oral evidence session\, Public Accounts Committee.\nWitnesses:
-  Iain Murray (Chartered Institute of Public Finance and Accountancy)\; Cl
- lr Daniel Cowan (Southend on Sea\, Local Government Association)\; Conrad
-  Smewing (HM Treasury)\; James Bowler CB (HM Treasury)\; Andrew Cartner (
- HM Treasury)\; Will Garton (Ministry for Housing\, Communities and Local 
- Government)\; Rosie Seymour (Ministry of Housing\, Communities and Local 
- Government)\; Bill Butler (Local Audit Office).\nhttps://api.parliament.u
- k/committees/events/28956
+  Iain Murray (Chartered Institute of Public Finance and Accountancy)\; Co
+ uncillor Daniel Cowan (Southend on Sea\, Local Government Association)\; 
+ Conrad Smewing (HM Treasury)\; James Bowler CB (HM Treasury)\; Andrew Car
+ tner (HM Treasury)\; Will Garton (Ministry of Housing\, Communities and L
+ ocal Government)\; Rosie Seymour (Ministry of Housing\, Communities and L
+ ocal Government)\; Bill Butler (Local Audit Office).\nhttps://api.parliam
+ ent.uk/committees/events/28956
 URL:https://api.parliament.uk/committees/events/28956
 END:VEVENT
 BEGIN:VEVENT

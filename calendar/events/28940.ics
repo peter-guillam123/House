@@ -3,16 +3,16 @@ VERSION:2.0
 PRODID:-//House//Committee calendars//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Scrutiny of the draft National Policy Statement on Data Centr
- es · National Policy Statement for Data Centres Committee
+X-WR-CALNAME:Scrutiny of the draft National Policy Statement for Data Cent
+ res · National Policy Statement for Data Centres Committee
 X-WR-TIMEZONE:Europe/London
 BEGIN:VEVENT
 UID:house-committee-event-28940@house.peter-guillam123.github.io
 DTSTAMP:20261207T160000Z
 DTSTART:20261207T160000
 DTEND:20261207T180000
-SUMMARY:Scrutiny of the draft National Policy Statement on Data Centres ·
-  National Policy Statement for Data Centres Committee
+SUMMARY:Scrutiny of the draft National Policy Statement for Data Centres 
+ · National Policy Statement for Data Centres Committee
 LOCATION:The Boothroyd Room\, Portcullis House
 DESCRIPTION:Oral evidence session\, National Policy Statement for Data Cen
  tres Committee.\nWitnesses: Matthew Evans (techUK)\; Sam Robinson (Social

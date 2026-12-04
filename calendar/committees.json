@@ -1,7 +1,7 @@
 {
-"built": "2026-12-03",
+"built": "2026-12-04",
 "windowDays": 56,
-"sessions": 41,
+"sessions": 42,
 "all": "committees.ics",
 "committees": [
 {
@@ -250,13 +250,6 @@
 "upcoming": 0
 },
 {
-"id": 858,
-"name": "Financial Services and Markets Bill [Lords]",
-"house": "Commons",
-"file": "committees/858-financial-services-and-markets-bill-lords.ics",
-"upcoming": 0
-},
-{
 "id": 697,
 "name": "Financial Services Regulation Committee",
 "house": "Lords",
@@ -345,7 +338,7 @@
 "name": "Housing, Communities and Local Government Committee",
 "house": "Commons",
 "file": "committees/17-housing-communities-and-local-government-committee.ics",
-"upcoming": 0
+"upcoming": 2
 },
 {
 "id": 93,
@@ -429,7 +422,7 @@
 "name": "Liaison Sub-Committee on Core Tasks of Select Committees",
 "house": "Commons",
 "file": "committees/841-liaison-sub-committee-on-core-tasks-of-select-committees.ics",
-"upcoming": 1
+"upcoming": 0
 },
 {
 "id": 596,
@@ -762,7 +755,6 @@
 28437,
 28543,
 28544,
-28573,
 28624,
 28636,
 28674,
@@ -783,6 +775,7 @@
 28956,
 28960,
 28961,
+28962,
 28978,
 28979,
 28983,
@@ -793,6 +786,7 @@
 28993,
 28998,
 29004,
+29006,
 29007,
 29008,
 29024
