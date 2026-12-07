@@ -19,4 +19,19 @@ DESCRIPTION:Oral evidence session\, Women and Equalities Committee.\nWitne
  28624
 URL:https://api.parliament.uk/committees/events/28624
 END:VEVENT
+BEGIN:VEVENT
+UID:house-committee-event-29009@house.peter-guillam123.github.io
+DTSTAMP:20261216T142000Z
+DTSTART:20261216T142000
+DTEND:20261216T163000
+SUMMARY:The violence against women and girls strategy · Women and Equalit
+ ies Committee
+LOCATION:Room 15\, Palace of Westminster
+DESCRIPTION:Oral evidence session\, Women and Equalities Committee.\nWitne
+ sses: Angela Craggs (Metropolitan Police)\; Sarah Crew (Avon and Somerset
+  Police)\; Helen Millichap (National Centre for VAWG and Public Protectio
+ n)\; Kevin Southworth (Metropolitan Police).\nhttps://api.parliament.uk/c
+ ommittees/events/29009
+URL:https://api.parliament.uk/committees/events/29009
+END:VEVENT
 END:VCALENDAR

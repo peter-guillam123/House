@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//House//Committee calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Future of UK compute in the age of AI · Science and Technolo
+ gy Committee
+X-WR-TIMEZONE:Europe/London
+BEGIN:VEVENT
+UID:house-committee-event-29038@house.peter-guillam123.github.io
+DTSTAMP:20261215T101500Z
+DTSTART:20261215T101500
+DTEND:20261215T123000
+SUMMARY:Future of UK compute in the age of AI · Science and Technology Co
+ mmittee
+LOCATION:To be confirmed
+DESCRIPTION:Oral evidence session\, Science and Technology Committee.\nWit
+ nesses: Karl Havard (Era4)\; Allan Bosley (Ark Data Centres)\; Spencer La
+ mb (Kao Data).\nhttps://api.parliament.uk/committees/events/29038
+URL:https://api.parliament.uk/committees/events/29038
+END:VEVENT
+END:VCALENDAR

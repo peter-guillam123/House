@@ -5,4 +5,22 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:House · Liaison Committee (Lords)
 X-WR-TIMEZONE:Europe/London
+BEGIN:VEVENT
+UID:house-committee-event-29037@house.peter-guillam123.github.io
+DTSTAMP:20261215T100000Z
+DTSTART:20261215T100000
+DTEND:20261215T130000
+SUMMARY:Fraud Act 2006 and Digital Fraud Committee – follow-up · Liaiso
+ n Committee (Lords)
+LOCATION:Room 3\, Palace of Westminster
+DESCRIPTION:Oral evidence session\, Liaison Committee (Lords).\nWitnesses:
+  Alexis Conran (Channel 5)\; Georgia Jones (Royal United Services Institu
+ te (RUSI))\; Wayne Stevens (Victim Support)\; Adrian Searle (several publ
+ ic and private sector organisations)\; Rachael Herbert (National Crime Ag
+ ency)\; Nik Adams (City of London Police)\; Julian David OBE (techUK)\; B
+ rian Webb (Communications Crime Strategy Group (CCSG))\; Jon Higham (Ofco
+ m)\; Amy Jordan (Ofcom)\; The Rt Hon. the Lord Hanson of Flint (Home Offi
+ ce).\nhttps://api.parliament.uk/committees/events/29037
+URL:https://api.parliament.uk/committees/events/29037
+END:VEVENT
 END:VCALENDAR

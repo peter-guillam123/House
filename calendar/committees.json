@@ -1,7 +1,7 @@
 {
-"built": "2026-12-06",
+"built": "2026-12-07",
 "windowDays": 56,
-"sessions": 43,
+"sessions": 47,
 "all": "committees.ics",
 "committees": [
 {
@@ -9,7 +9,7 @@
 "name": "Administration Committee",
 "house": "Commons",
 "file": "committees/2-administration-committee.ics",
-"upcoming": 0
+"upcoming": 1
 },
 {
 "id": 202,
@@ -324,7 +324,7 @@
 "name": "Home Affairs Committee",
 "house": "Commons",
 "file": "committees/83-home-affairs-committee.ics",
-"upcoming": 1
+"upcoming": 0
 },
 {
 "id": 362,
@@ -415,7 +415,7 @@
 "name": "Liaison Committee (Lords)",
 "house": "Lords",
 "file": "committees/187-liaison-committee-lords.ics",
-"upcoming": 0
+"upcoming": 1
 },
 {
 "id": 841,
@@ -604,7 +604,7 @@
 "name": "Science and Technology Committee",
 "house": "Lords",
 "file": "committees/193-science-and-technology-committee.ics",
-"upcoming": 1
+"upcoming": 2
 },
 {
 "id": 135,
@@ -618,7 +618,7 @@
 "name": "Scottish Affairs Committee",
 "house": "Commons",
 "file": "committees/136-scottish-affairs-committee.ics",
-"upcoming": 2
+"upcoming": 3
 },
 {
 "id": 411,
@@ -737,7 +737,7 @@
 "name": "Women and Equalities Committee",
 "house": "Commons",
 "file": "committees/328-women-and-equalities-committee.ics",
-"upcoming": 1
+"upcoming": 2
 },
 {
 "id": 164,
@@ -748,13 +748,14 @@
 }
 ],
 "events": [
-27669,
 27944,
 28275,
+28343,
 28388,
 28437,
 28543,
 28544,
+28546,
 28624,
 28636,
 28674,
@@ -789,7 +790,10 @@
 29006,
 29007,
 29008,
+29009,
 29024,
-29035
+29035,
+29037,
+29038
 ]
 }

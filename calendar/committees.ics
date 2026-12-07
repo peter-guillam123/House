@@ -43,21 +43,9 @@ LOCATION:The Boothroyd Room\, Portcullis House
 DESCRIPTION:Oral evidence session\, National Policy Statement for Data Cen
  tres Committee.\nWitnesses: Matthew Evans (techUK)\; Sam Robinson (Social
   Market Foundation)\; Steen Stewart (Crown Hosting Framework Authority)\;
-  Steve Smith (National Grid)\; Claire Dykta (NESO)\; Eleanor Warburton (O
- fgem).\nhttps://api.parliament.uk/committees/events/28940
+  Steve Smith (National Grid)\; Claire Dykta (NESO)\; Akshay Kaul (Ofgem).
+ \nhttps://api.parliament.uk/committees/events/28940
 URL:https://api.parliament.uk/committees/events/28940
-END:VEVENT
-BEGIN:VEVENT
-UID:house-committee-event-27669@house.peter-guillam123.github.io
-DTSTAMP:20261207T163000Z
-DTSTART:20261207T163000
-DTEND:20261207T183000
-SUMMARY:Progress of government drugs policy · Home Affairs Committee
-LOCATION:The Wilson Room\, Portcullis House
-DESCRIPTION:Oral evidence session\, Home Affairs Committee.\nWitnesses: Da
- me Carol Black GBE FCRP\, Independent adviser to the UK government on dru
- gs.\nhttps://api.parliament.uk/committees/events/27669
-URL:https://api.parliament.uk/committees/events/27669
 END:VEVENT
 BEGIN:VEVENT
 UID:house-committee-event-28990@house.peter-guillam123.github.io
@@ -71,6 +59,20 @@ DESCRIPTION:Oral evidence session\, Treasury Committee.\nWitnesses: Hannah
  hael Lee (First Central Group).\nhttps://api.parliament.uk/committees/eve
  nts/28990
 URL:https://api.parliament.uk/committees/events/28990
+END:VEVENT
+BEGIN:VEVENT
+UID:house-committee-event-28674@house.peter-guillam123.github.io
+DTSTAMP:20261208T100000Z
+DTSTART:20261208T100000
+DTEND:20261208T121500
+SUMMARY:Non-Disclosure Agreements · Digital\, Culture\, Media and Sport C
+ ommittee
+LOCATION:The Macmillan Room\, Portcullis House
+DESCRIPTION:Oral evidence session\, Digital\, Culture\, Media and Sport Co
+ mmittee.\nWitnesses: Beth Hale\; Zelda Perkins CBE (Can’t Buy My Silenc
+ e)\; Philippa Childs (Bectu)\; Jen Smith (Creative Industries Independent
+  Standards Authority).\nhttps://api.parliament.uk/committees/events/28674
+URL:https://api.parliament.uk/committees/events/28674
 END:VEVENT
 BEGIN:VEVENT
 UID:house-committee-event-28882@house.peter-guillam123.github.io
@@ -142,7 +144,8 @@ SUMMARY:Electronic border management systems · Justice and Home Affairs C
 LOCATION:Room 3\, Palace of Westminster
 DESCRIPTION:Oral evidence session\, Justice and Home Affairs Committee.\nW
  itnesses: Mr Ben Garratt (Logistics UK)\; Alastair Gunn (Road Haulage Ass
- ociation).\nhttps://api.parliament.uk/committees/events/27944
+ ociation)\; Nigel Farminer (Home Office)\; Rebecca Bradford (Home Office)
+ .\nhttps://api.parliament.uk/committees/events/27944
 URL:https://api.parliament.uk/committees/events/27944
 END:VEVENT
 BEGIN:VEVENT
@@ -158,20 +161,6 @@ DESCRIPTION:Oral evidence session\, Defence Committee.\nWitnesses: Paul Ma
  owan Allport (The Human Security Centre).\nhttps://api.parliament.uk/comm
  ittees/events/28437
 URL:https://api.parliament.uk/committees/events/28437
-END:VEVENT
-BEGIN:VEVENT
-UID:house-committee-event-28674@house.peter-guillam123.github.io
-DTSTAMP:20261208T110000Z
-DTSTART:20261208T110000
-DTEND:20261208T110000
-SUMMARY:Non-Disclosure Agreements · Digital\, Culture\, Media and Sport C
- ommittee
-LOCATION:The Macmillan Room\, Portcullis House
-DESCRIPTION:Oral evidence session\, Digital\, Culture\, Media and Sport Co
- mmittee.\nWitnesses: Philippa Childs (Bectu)\; Jen Smith (Creative Indust
- ries Independent Standards Authority)\; Beth Hale\; Zelda Perkins CBE (Ca
- n’t Buy My Silence).\nhttps://api.parliament.uk/committees/events/28674
-URL:https://api.parliament.uk/committees/events/28674
 END:VEVENT
 BEGIN:VEVENT
 UID:house-committee-event-28902@house.peter-guillam123.github.io
@@ -232,10 +221,12 @@ DESCRIPTION:Oral evidence session\, Business\, Innovation\, Science and Tr
   Lotten (British Council)\; Tom Kiehl (UK Music)\; Martin Kent (Departmen
  t for Business\, Innovation\, Science and Trade)\; Alan Gogbashian (Depar
  tment for Business\, Innovation\, Science and Trade)\; Jaya Choraria (Dep
- artment for Business\, Innovation\, Science and Trade)\; The Lord Sarwar 
- (Department for Business\, Innovation\, Science and Trade)\; Tim Reid (UK
-  Export Finance)\; Isobel Stephen (Department for Business\, Innovation\,
-  Science and Trade).\nhttps://api.parliament.uk/committees/events/28960
+ artment for Business\, Innovation\, Science and Trade)\; Ceri Morgan CBE 
+ (Department for Business\, Innovation\, Science and Trade)\; The Lord Sar
+ war (Department for Business\, Innovation\, Science and Trade)\; Tim Reid
+  (UK Export Finance)\; Isobel Stephen (Department for Business\, Innovati
+ on\, Science and Trade).\nhttps://api.parliament.uk/committees/events/289
+ 60
 URL:https://api.parliament.uk/committees/events/28960
 END:VEVENT
 BEGIN:VEVENT
@@ -362,10 +353,11 @@ LOCATION:The Grimond Room\, Portcullis House
 DESCRIPTION:Oral evidence session\, Housing\, Communities and Local Govern
  ment Committee.\nWitnesses: Helen Godwin (West of England Combined Author
  ity)\; Councillor Stephen Cowan (London Councils)\; Kirsty McLean (Liverp
- ool City Region Combined Authority)\; Luke Impett (Airbnb)\; Kate Nicholl
- s (UK Hospitality)\; Owen Hazell (Cornwall Chamber of Commerce)\; Elin Wi
- lliamson (Edinburgh City Council)\; Councillor Jennifer Burch (Cardiff Co
- uncil).\nhttps://api.parliament.uk/committees/events/28962
+ ool City Region Combined Authority)\; Gareth Young (Greater London Author
+ ity)\; Luke Impett (Airbnb)\; Kate Nicholls (UK Hospitality)\; Owen Hazel
+ l (Cornwall Chamber of Commerce)\; Elin Williamson (Edinburgh City Counci
+ l)\; Councillor Jennifer Burch (Cardiff Council).\nhttps://api.parliament
+ .uk/committees/events/28962
 URL:https://api.parliament.uk/committees/events/28962
 END:VEVENT
 BEGIN:VEVENT
@@ -482,6 +474,18 @@ DESCRIPTION:Oral evidence session\, Public Accounts Committee.\nWitnesses:
 URL:https://api.parliament.uk/committees/events/28956
 END:VEVENT
 BEGIN:VEVENT
+UID:house-committee-event-28546@house.peter-guillam123.github.io
+DTSTAMP:20261214T093000Z
+DTSTART:20261214T093000
+DTEND:20261214T113000
+SUMMARY:Oral evidence · Scottish Affairs Committee
+LOCATION:Glasgow
+DESCRIPTION:Oral evidence session\, Scottish Affairs Committee.\nWitnesses
+ : Professor Penny Macbeth (Glasgow School of Art)\; Terry Levintha (Edinb
+ urgh World Heritage).\nhttps://api.parliament.uk/committees/events/28546
+URL:https://api.parliament.uk/committees/events/28546
+END:VEVENT
+BEGIN:VEVENT
 UID:house-committee-event-28983@house.peter-guillam123.github.io
 DTSTAMP:20261214T153000Z
 DTSTART:20261214T153000
@@ -495,6 +499,51 @@ DESCRIPTION:Oral evidence session\, Public Accounts Committee.\nWitnesses:
   CBE (Ministry of Defence).\nhttps://api.parliament.uk/committees/events/
  28983
 URL:https://api.parliament.uk/committees/events/28983
+END:VEVENT
+BEGIN:VEVENT
+UID:house-committee-event-29037@house.peter-guillam123.github.io
+DTSTAMP:20261215T100000Z
+DTSTART:20261215T100000
+DTEND:20261215T130000
+SUMMARY:Fraud Act 2006 and Digital Fraud Committee – follow-up · Liaiso
+ n Committee (Lords)
+LOCATION:Room 3\, Palace of Westminster
+DESCRIPTION:Oral evidence session\, Liaison Committee (Lords).\nWitnesses:
+  Alexis Conran (Channel 5)\; Georgia Jones (Royal United Services Institu
+ te (RUSI))\; Wayne Stevens (Victim Support)\; Adrian Searle (several publ
+ ic and private sector organisations)\; Rachael Herbert (National Crime Ag
+ ency)\; Nik Adams (City of London Police)\; Julian David OBE (techUK)\; B
+ rian Webb (Communications Crime Strategy Group (CCSG))\; Jon Higham (Ofco
+ m)\; Amy Jordan (Ofcom)\; The Rt Hon. the Lord Hanson of Flint (Home Offi
+ ce).\nhttps://api.parliament.uk/committees/events/29037
+URL:https://api.parliament.uk/committees/events/29037
+END:VEVENT
+BEGIN:VEVENT
+UID:house-committee-event-28343@house.peter-guillam123.github.io
+DTSTAMP:20261215T101000Z
+DTSTART:20261215T101000
+DTEND:20261215T111500
+SUMMARY:General Election Planning · Administration Committee
+LOCATION:TBC
+DESCRIPTION:Oral evidence session\, Administration Committee.\nWitnesses: 
+ Rt Hon Sir Mark Tami MP\; Dame Rebecca Harris MP (Member of the House of 
+ Commons)\; Wendy Chamberlain MP (Member of the House of Commons)\; John P
+ ullinger (Electoral Commission)\; Rebecca McKee (Institute for Government
+ ).\nhttps://api.parliament.uk/committees/events/28343
+URL:https://api.parliament.uk/committees/events/28343
+END:VEVENT
+BEGIN:VEVENT
+UID:house-committee-event-29038@house.peter-guillam123.github.io
+DTSTAMP:20261215T101500Z
+DTSTART:20261215T101500
+DTEND:20261215T123000
+SUMMARY:Future of UK compute in the age of AI · Science and Technology Co
+ mmittee
+LOCATION:To be confirmed
+DESCRIPTION:Oral evidence session\, Science and Technology Committee.\nWit
+ nesses: Karl Havard (Era4)\; Allan Bosley (Ark Data Centres)\; Spencer La
+ mb (Kao Data).\nhttps://api.parliament.uk/committees/events/29038
+URL:https://api.parliament.uk/committees/events/29038
 END:VEVENT
 BEGIN:VEVENT
 UID:house-committee-event-28636@house.peter-guillam123.github.io
@@ -558,6 +607,21 @@ DESCRIPTION:Oral evidence session\, Public Services Committee.\nWitnesses:
   Josh MacAlister MP (Department for Education).\nhttps://api.parliament.u
  k/committees/events/28708
 URL:https://api.parliament.uk/committees/events/28708
+END:VEVENT
+BEGIN:VEVENT
+UID:house-committee-event-29009@house.peter-guillam123.github.io
+DTSTAMP:20261216T142000Z
+DTSTART:20261216T142000
+DTEND:20261216T163000
+SUMMARY:The violence against women and girls strategy · Women and Equalit
+ ies Committee
+LOCATION:Room 15\, Palace of Westminster
+DESCRIPTION:Oral evidence session\, Women and Equalities Committee.\nWitne
+ sses: Angela Craggs (Metropolitan Police)\; Sarah Crew (Avon and Somerset
+  Police)\; Helen Millichap (National Centre for VAWG and Public Protectio
+ n)\; Kevin Southworth (Metropolitan Police).\nhttps://api.parliament.uk/c
+ ommittees/events/29009
+URL:https://api.parliament.uk/committees/events/29009
 END:VEVENT
 BEGIN:VEVENT
 UID:house-committee-event-28984@house.peter-guillam123.github.io
