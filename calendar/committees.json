@@ -1,7 +1,7 @@
 {
 "built": "2026-12-08",
 "windowDays": 56,
-"sessions": 44,
+"sessions": 50,
 "all": "committees.ics",
 "committees": [
 {
@@ -44,7 +44,7 @@
 "name": "Business, Innovation, Science and Trade Committee",
 "house": "Commons",
 "file": "committees/365-business-innovation-science-and-trade-committee.ics",
-"upcoming": 1
+"upcoming": 2
 },
 {
 "id": 783,
@@ -184,7 +184,7 @@
 "name": "Draft Conversion Practices Bill (Joint Committee)",
 "house": "Joint",
 "file": "committees/851-draft-conversion-practices-bill-joint-committee.ics",
-"upcoming": 0
+"upcoming": 1
 },
 {
 "id": 175,
@@ -198,14 +198,14 @@
 "name": "Education Committee",
 "house": "Commons",
 "file": "committees/203-education-committee.ics",
-"upcoming": 1
+"upcoming": 2
 },
 {
 "id": 664,
 "name": "Energy Security and Net Zero Committee",
 "house": "Commons",
 "file": "committees/664-energy-security-and-net-zero-committee.ics",
-"upcoming": 1
+"upcoming": 2
 },
 {
 "id": 515,
@@ -219,7 +219,7 @@
 "name": "Environment, Food and Rural Affairs Committee",
 "house": "Commons",
 "file": "committees/52-environment-food-and-rural-affairs-committee.ics",
-"upcoming": 0
+"upcoming": 1
 },
 {
 "id": 62,
@@ -366,7 +366,7 @@
 "name": "International Agreements Committee",
 "house": "Lords",
 "file": "committees/448-international-agreements-committee.ics",
-"upcoming": 0
+"upcoming": 1
 },
 {
 "id": 98,
@@ -485,7 +485,7 @@
 "name": "Northern Ireland Affairs Committee",
 "house": "Commons",
 "file": "committees/120-northern-ireland-affairs-committee.ics",
-"upcoming": 1
+"upcoming": 2
 },
 {
 "id": 769,
@@ -555,7 +555,7 @@
 "name": "Public Accounts Commission",
 "house": "Commons",
 "file": "committees/207-public-accounts-commission.ics",
-"upcoming": 2
+"upcoming": 1
 },
 {
 "id": 127,
@@ -756,11 +756,11 @@
 28742,
 28764,
 28788,
+28789,
 28796,
 28882,
 28902,
 28909,
-28911,
 28931,
 28946,
 28956,
@@ -775,15 +775,21 @@
 28990,
 28991,
 28993,
+28996,
 28998,
+29001,
 29004,
 29006,
 29007,
 29008,
 29009,
 29024,
+29033,
 29035,
 29037,
-29038
+29038,
+29048,
+29050,
+29055
 ]
 }

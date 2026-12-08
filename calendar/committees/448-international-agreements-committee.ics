@@ -5,4 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:House · International Agreements Committee
 X-WR-TIMEZONE:Europe/London
+BEGIN:VEVENT
+UID:house-committee-event-29050@house.peter-guillam123.github.io
+DTSTAMP:20261216T140000Z
+DTSTART:20261216T140000
+DTEND:20261216T150000
+SUMMARY:Trade in a turbulent world: how should the UK deploy its trade ins
+ truments? · International Agreements Committee
+LOCATION:Palace of Westminster
+DESCRIPTION:Oral evidence session\, International Agreements Committee.\nW
+ itnesses: The Lord Sarwar (Department for Business\, Innovation\, Science
+  and Trade)\; Amanda Brooks (Department for Business\, Innovation\, Scien
+ ce and Trade).\nhttps://api.parliament.uk/committees/events/29050
+URL:https://api.parliament.uk/committees/events/29050
+END:VEVENT
 END:VCALENDAR

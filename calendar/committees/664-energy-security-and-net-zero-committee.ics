@@ -21,4 +21,16 @@ DESCRIPTION:Oral evidence session\, Energy Security and Net Zero Committee
  rgy).\nhttps://api.parliament.uk/committees/events/28993
 URL:https://api.parliament.uk/committees/events/28993
 END:VEVENT
+BEGIN:VEVENT
+UID:house-committee-event-28996@house.peter-guillam123.github.io
+DTSTAMP:20261216T093000Z
+DTSTART:20261216T093000
+DTEND:20261216T113000
+SUMMARY:Work of GB Energy · Energy Security and Net Zero Committee
+LOCATION:TBC
+DESCRIPTION:Oral evidence session\, Energy Security and Net Zero Committee
+ .\nWitnesses: Dan McGrail (GB Energy)\; Alwyn Poulter (GB Energy).\nhttps
+ ://api.parliament.uk/committees/events/28996
+URL:https://api.parliament.uk/committees/events/28996
+END:VEVENT
 END:VCALENDAR
