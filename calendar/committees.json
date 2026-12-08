@@ -1,7 +1,7 @@
 {
-"built": "2026-12-07",
+"built": "2026-12-08",
 "windowDays": 56,
-"sessions": 47,
+"sessions": 44,
 "all": "committees.ics",
 "committees": [
 {
@@ -10,6 +10,13 @@
 "house": "Commons",
 "file": "committees/2-administration-committee.ics",
 "upcoming": 1
+},
+{
+"id": 169,
+"name": "Audit and Risk Assurance Committee (Lords)",
+"house": "Lords",
+"file": "committees/169-audit-and-risk-assurance-committee-lords.ics",
+"upcoming": 0
 },
 {
 "id": 202,
@@ -257,13 +264,6 @@
 "upcoming": 1
 },
 {
-"id": 410,
-"name": "First Delegated Legislation Committee",
-"house": "Commons",
-"file": "committees/410-first-delegated-legislation-committee.ics",
-"upcoming": 0
-},
-{
 "id": 78,
 "name": "Foreign Affairs Committee",
 "house": "Commons",
@@ -464,7 +464,7 @@
 "name": "National Policy Statement for Data Centres Committee",
 "house": "Commons",
 "file": "committees/862-national-policy-statement-for-data-centres-committee.ics",
-"upcoming": 1
+"upcoming": 0
 },
 {
 "id": 832,
@@ -562,7 +562,7 @@
 "name": "Public Accounts Committee",
 "house": "Commons",
 "file": "committees/127-public-accounts-committee.ics",
-"upcoming": 4
+"upcoming": 3
 },
 {
 "id": 327,
@@ -618,14 +618,7 @@
 "name": "Scottish Affairs Committee",
 "house": "Commons",
 "file": "committees/136-scottish-affairs-committee.ics",
-"upcoming": 3
-},
-{
-"id": 411,
-"name": "Second Delegated Legislation Committee",
-"house": "Commons",
-"file": "committees/411-second-delegated-legislation-committee.ics",
-"upcoming": 0
+"upcoming": 2
 },
 {
 "id": 255,
@@ -753,7 +746,6 @@
 28343,
 28388,
 28437,
-28543,
 28544,
 28546,
 28624,
@@ -770,9 +762,7 @@
 28909,
 28911,
 28931,
-28940,
 28946,
-28955,
 28956,
 28960,
 28961,
