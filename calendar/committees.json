@@ -1,7 +1,7 @@
 {
-"built": "2026-12-08",
+"built": "2026-12-09",
 "windowDays": 56,
-"sessions": 50,
+"sessions": 35,
 "all": "committees.ics",
 "committees": [
 {
@@ -23,7 +23,7 @@
 "name": "Backbench Business Committee",
 "house": "Commons",
 "file": "committees/202-backbench-business-committee.ics",
-"upcoming": 1
+"upcoming": 0
 },
 {
 "id": 682,
@@ -44,7 +44,7 @@
 "name": "Business, Innovation, Science and Trade Committee",
 "house": "Commons",
 "file": "committees/365-business-innovation-science-and-trade-committee.ics",
-"upcoming": 2
+"upcoming": 1
 },
 {
 "id": 783,
@@ -149,7 +149,7 @@
 "name": "Defence Committee",
 "house": "Commons",
 "file": "committees/24-defence-committee.ics",
-"upcoming": 2
+"upcoming": 1
 },
 {
 "id": 343,
@@ -170,7 +170,7 @@
 "name": "Digital, Culture, Media and Sport Committee",
 "house": "Commons",
 "file": "committees/378-digital-culture-media-and-sport-committee.ics",
-"upcoming": 1
+"upcoming": 0
 },
 {
 "id": 831,
@@ -191,14 +191,14 @@
 "name": "Economic Affairs Committee",
 "house": "Lords",
 "file": "committees/175-economic-affairs-committee.ics",
-"upcoming": 1
+"upcoming": 0
 },
 {
 "id": 203,
 "name": "Education Committee",
 "house": "Commons",
 "file": "committees/203-education-committee.ics",
-"upcoming": 2
+"upcoming": 1
 },
 {
 "id": 664,
@@ -233,7 +233,7 @@
 "name": "European Affairs Committee",
 "house": "Lords",
 "file": "committees/516-european-affairs-committee.ics",
-"upcoming": 1
+"upcoming": 0
 },
 {
 "id": 230,
@@ -289,7 +289,7 @@
 "name": "Health and Social Care Committee",
 "house": "Commons",
 "file": "committees/81-health-and-social-care-committee.ics",
-"upcoming": 1
+"upcoming": 0
 },
 {
 "id": 597,
@@ -338,7 +338,7 @@
 "name": "Housing, Communities and Local Government Committee",
 "house": "Commons",
 "file": "committees/17-housing-communities-and-local-government-committee.ics",
-"upcoming": 2
+"upcoming": 1
 },
 {
 "id": 93,
@@ -373,7 +373,7 @@
 "name": "International Development Committee",
 "house": "Commons",
 "file": "committees/98-international-development-committee.ics",
-"upcoming": 1
+"upcoming": 0
 },
 {
 "id": 347,
@@ -394,14 +394,14 @@
 "name": "Justice and Home Affairs Committee",
 "house": "Lords",
 "file": "committees/519-justice-and-home-affairs-committee.ics",
-"upcoming": 1
+"upcoming": 0
 },
 {
 "id": 102,
 "name": "Justice Committee",
 "house": "Commons",
 "file": "committees/102-justice-committee.ics",
-"upcoming": 1
+"upcoming": 0
 },
 {
 "id": 103,
@@ -551,13 +551,6 @@
 "upcoming": 0
 },
 {
-"id": 207,
-"name": "Public Accounts Commission",
-"house": "Commons",
-"file": "committees/207-public-accounts-commission.ics",
-"upcoming": 1
-},
-{
 "id": 127,
 "name": "Public Accounts Committee",
 "house": "Commons",
@@ -569,7 +562,7 @@
 "name": "Public Administration and Constitutional Affairs Committee",
 "house": "Commons",
 "file": "committees/327-public-administration-and-constitutional-affairs-committee.ics",
-"upcoming": 1
+"upcoming": 0
 },
 {
 "id": 430,
@@ -604,7 +597,7 @@
 "name": "Science and Technology Committee",
 "house": "Lords",
 "file": "committees/193-science-and-technology-committee.ics",
-"upcoming": 2
+"upcoming": 1
 },
 {
 "id": 135,
@@ -702,20 +695,13 @@
 "name": "Treasury Committee",
 "house": "Commons",
 "file": "committees/158-treasury-committee.ics",
-"upcoming": 2
+"upcoming": 1
 },
 {
 "id": 600,
 "name": "Treasury Sub-Committee on Financial Services Regulations",
 "house": "Commons",
 "file": "committees/600-treasury-sub-committee-on-financial-services-regulations.ics",
-"upcoming": 0
-},
-{
-"id": 860,
-"name": "Visitor Levy (England) Bill",
-"house": "Commons",
-"file": "committees/860-visitor-levy-england-bill.ics",
 "upcoming": 0
 },
 {
@@ -741,46 +727,31 @@
 }
 ],
 "events": [
-27944,
 28275,
 28343,
 28388,
-28437,
 28544,
 28546,
 28624,
 28636,
-28674,
 28707,
 28708,
 28742,
 28764,
 28788,
 28789,
-28796,
-28882,
-28902,
-28909,
-28931,
-28946,
 28956,
-28960,
 28961,
 28962,
-28978,
-28979,
 28983,
 28984,
 28988,
-28990,
 28991,
 28993,
 28996,
 28998,
 29001,
 29004,
-29006,
-29007,
 29008,
 29009,
 29024,

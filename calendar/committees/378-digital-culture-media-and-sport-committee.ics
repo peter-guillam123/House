@@ -5,18 +5,4 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:House · Digital\, Culture\, Media and Sport Committee
 X-WR-TIMEZONE:Europe/London
-BEGIN:VEVENT
-UID:house-committee-event-28674@house.peter-guillam123.github.io
-DTSTAMP:20261208T100000Z
-DTSTART:20261208T100000
-DTEND:20261208T121500
-SUMMARY:Non-Disclosure Agreements · Digital\, Culture\, Media and Sport C
- ommittee
-LOCATION:The Macmillan Room\, Portcullis House
-DESCRIPTION:Oral evidence session\, Digital\, Culture\, Media and Sport Co
- mmittee.\nWitnesses: Beth Hale\; Zelda Perkins CBE (Can’t Buy My Silenc
- e)\; Philippa Childs (Bectu)\; Jen Smith (Creative Industries Independent
-  Standards Authority).\nhttps://api.parliament.uk/committees/events/28674
-URL:https://api.parliament.uk/committees/events/28674
-END:VEVENT
 END:VCALENDAR

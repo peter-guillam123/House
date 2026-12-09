@@ -6,29 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:House · Business\, Innovation\, Science and Trade Committee
 X-WR-TIMEZONE:Europe/London
 BEGIN:VEVENT
-UID:house-committee-event-28960@house.peter-guillam123.github.io
-DTSTAMP:20261208T143000Z
-DTSTART:20261208T143000
-DTEND:20261208T170000
-SUMMARY:UK export support services · Business\, Innovation\, Science and 
- Trade Committee
-LOCATION:The Grimond Room\, Portcullis House
-DESCRIPTION:Oral evidence session\, Business\, Innovation\, Science and Tr
- ade Committee.\nWitnesses: James Stephens (DHL)\; Søren Nikolajsen (NatW
- est Commercial and Institutional)\; Jaya Vohra (Barclays)\; Linda Middlet
- on-Jones (International Trade Matters)\; Tom Fussell (BBC Studios)\; Mona
-  Lotten (British Council)\; Tom Kiehl (UK Music)\; Martin Kent (Departmen
- t for Business\, Innovation\, Science and Trade)\; Alan Gogbashian (Depar
- tment for Business\, Innovation\, Science and Trade)\; Jaya Choraria (Dep
- artment for Business\, Innovation\, Science and Trade)\; Ceri Morgan CBE 
- (Department for Business\, Innovation\, Science and Trade)\; The Lord Sar
- war (Department for Business\, Innovation\, Science and Trade)\; Tim Reid
-  (UK Export Finance)\; Isobel Stephen (Department for Business\, Innovati
- on\, Science and Trade).\nhttps://api.parliament.uk/committees/events/289
- 60
-URL:https://api.parliament.uk/committees/events/28960
-END:VEVENT
-BEGIN:VEVENT
 UID:house-committee-event-29055@house.peter-guillam123.github.io
 DTSTAMP:20261215T143000Z
 DTSTART:20261215T143000
