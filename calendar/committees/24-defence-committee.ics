@@ -10,10 +10,11 @@ UID:house-committee-event-28636@house.peter-guillam123.github.io
 DTSTAMP:20261215T103000Z
 DTSTART:20261215T103000
 DTEND:20261215T123000
-SUMMARY:Oral evidence · Defence Committee
-LOCATION:TBC
-DESCRIPTION:Oral evidence session\, Defence Committee.\nWitnesses to be an
- nounced.\nhttps://api.parliament.uk/committees/events/28636
+SUMMARY:The work of the Chief of Defence Staff · Defence Committee
+LOCATION:The Boothroyd Room\, Portcullis House
+DESCRIPTION:Oral evidence session\, Defence Committee.\nWitnesses: Air Chi
+ ef Marshal Sir Richard Knighton (Ministry of Defence).\nhttps://api.parli
+ ament.uk/committees/events/28636
 URL:https://api.parliament.uk/committees/events/28636
 END:VEVENT
 END:VCALENDAR

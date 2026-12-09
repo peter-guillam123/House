@@ -5,4 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:House · Digital\, Culture\, Media and Sport Committee
 X-WR-TIMEZONE:Europe/London
+BEGIN:VEVENT
+UID:house-committee-event-28744@house.peter-guillam123.github.io
+DTSTAMP:20261215T100000Z
+DTSTART:20261215T100000
+DTEND:20261215T120000
+SUMMARY:National Youth Strategy: One year on · Digital\, Culture\, Media 
+ and Sport Committee
+LOCATION:Room 16\, Palace of Westminster
+DESCRIPTION:Oral evidence session\, Digital\, Culture\, Media and Sport Co
+ mmittee.\nWitnesses: Koby Davis\; Serena Wiebe\; Laura Cunliffe-Hall (UK 
+ Youth)\; Abbee McLatchie (National Youth Agency).\nhttps://api.parliament
+ .uk/committees/events/28744
+URL:https://api.parliament.uk/committees/events/28744
+END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//House//Committee calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Scrutiny of the draft National Policy Statement for Data Cent
+ res · National Policy Statement for Data Centres Committee
+X-WR-TIMEZONE:Europe/London
+BEGIN:VEVENT
+UID:house-committee-event-28942@house.peter-guillam123.github.io
+DTSTAMP:20261214T160000Z
+DTSTART:20261214T160000
+DTEND:20261214T180000
+SUMMARY:Scrutiny of the draft National Policy Statement for Data Centres 
+ · National Policy Statement for Data Centres Committee
+LOCATION:The Boothroyd Room\, Portcullis House
+DESCRIPTION:Oral evidence session\, National Policy Statement for Data Cen
+ tres Committee.\nWitnesses: Professor Aoife Foley (The University of Manc
+ hester)\; Richard Thompson (Environment Agency)\; Sunny Hundal (Cheap Cle
+ an Energy Alliance)\; Niamh Gallagher (Amazon)\; Mark Lee (Deep Green)\; 
+ Maurice Mortell (Digital Infrastructure Ireland).\nhttps://api.parliament
+ .uk/committees/events/28942
+URL:https://api.parliament.uk/committees/events/28942
+END:VEVENT
+END:VCALENDAR

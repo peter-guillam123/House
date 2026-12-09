@@ -15,8 +15,9 @@ LOCATION:Room 16\, Palace of Westminster
 DESCRIPTION:Oral evidence session\, Scottish Affairs Committee.\nWitnesses
  : Rt Hon Douglas Alexander MP (Scotland Office)\; Fiona Mettam (Scotland 
  Office)\; Melanie Ward MP (Scotland Office)\; The Baroness Smith of Cluny
-  KC (Office of the Advocate General for Scotland).\nhttps://api.parliamen
- t.uk/committees/events/28544
+  KC (Office of the Advocate General for Scotland)\; Jim Gaughan (Office o
+ f the Advocate General for Scotland).\nhttps://api.parliament.uk/committe
+ es/events/28544
 URL:https://api.parliament.uk/committees/events/28544
 END:VEVENT
 BEGIN:VEVENT
@@ -24,12 +25,24 @@ UID:house-committee-event-28546@house.peter-guillam123.github.io
 DTSTAMP:20261214T093000Z
 DTSTART:20261214T093000
 DTEND:20261214T113000
-SUMMARY:Oral evidence · Scottish Affairs Committee
+SUMMARY:One-off: Edinburgh & Glasgow Fires · Scottish Affairs Committee
 LOCATION:Glasgow
 DESCRIPTION:Oral evidence session\, Scottish Affairs Committee.\nWitnesses
  : Professor Penny Macbeth (Glasgow School of Art)\; Terry Levinthal (Edin
  burgh World Heritage)\; Niall Murphy (Glasgow City Heritage Trust).\nhttp
  s://api.parliament.uk/committees/events/28546
 URL:https://api.parliament.uk/committees/events/28546
+END:VEVENT
+BEGIN:VEVENT
+UID:house-committee-event-28547@house.peter-guillam123.github.io
+DTSTAMP:20261216T143000Z
+DTSTART:20261216T143000
+DTEND:20261216T163000
+SUMMARY:The dual role of the Lord Advocate · Scottish Affairs Committee
+LOCATION:The Wilson Room\, Portcullis House
+DESCRIPTION:Oral evidence session\, Scottish Affairs Committee.\nWitnesses
+ : The Rt Hon Ruth Charteris KC\; John Logue (Crown Office and Procurator 
+ Fiscal Service).\nhttps://api.parliament.uk/committees/events/28547
+URL:https://api.parliament.uk/committees/events/28547
 END:VEVENT
 END:VCALENDAR

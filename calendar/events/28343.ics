@@ -11,12 +11,12 @@ DTSTAMP:20261215T101000Z
 DTSTART:20261215T101000
 DTEND:20261215T111500
 SUMMARY:General Election Planning · Administration Committee
-LOCATION:TBC
+LOCATION:Room 15\, Palace of Westminster
 DESCRIPTION:Oral evidence session\, Administration Committee.\nWitnesses: 
- Rt Hon Sir Mark Tami MP\; Dame Rebecca Harris MP (Member of the House of 
- Commons)\; Wendy Chamberlain MP (Member of the House of Commons)\; John P
- ullinger CBE (Electoral Commission)\; Dr Rebecca McKee (Institute for Gov
- ernment).\nhttps://api.parliament.uk/committees/events/28343
+ Rt Hon Sir Mark Tami MP\; Wendy Chamberlain MP (Member of the House of Co
+ mmons)\; Paul Holmes MP (House of Commons)\; John Pullinger CBE (Electora
+ l Commission)\; Dr Rebecca McKee (Institute for Government).\nhttps://api
+ .parliament.uk/committees/events/28343
 URL:https://api.parliament.uk/committees/events/28343
 END:VEVENT
 END:VCALENDAR

@@ -5,4 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:House · Foreign Affairs Committee
 X-WR-TIMEZONE:Europe/London
+BEGIN:VEVENT
+UID:house-committee-event-29047@house.peter-guillam123.github.io
+DTSTAMP:20261215T103000Z
+DTSTART:20261215T103000
+DTEND:20261215T123000
+SUMMARY:Work of the Foreign\, Commonwealth and Development Office · Forei
+ gn Affairs Committee
+LOCATION:The Wilson Room\, Portcullis House
+DESCRIPTION:Oral evidence session\, Foreign Affairs Committee.\nWitnesses:
+  Lindy Cameron (Foreign\, Commonwealth and Development Office)\; Nick Dye
+ r (Foreign\, Commonwealth & Development Office)\; Tim Jones (Foreign\, Co
+ mmonwealth & Development Office).\nhttps://api.parliament.uk/committees/e
+ vents/29047
+URL:https://api.parliament.uk/committees/events/29047
+END:VEVENT
 END:VCALENDAR

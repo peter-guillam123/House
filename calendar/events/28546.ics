@@ -3,14 +3,15 @@ VERSION:2.0
 PRODID:-//House//Committee calendars//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Oral evidence · Scottish Affairs Committee
+X-WR-CALNAME:One-off: Edinburgh & Glasgow Fires · Scottish Affairs Commit
+ tee
 X-WR-TIMEZONE:Europe/London
 BEGIN:VEVENT
 UID:house-committee-event-28546@house.peter-guillam123.github.io
 DTSTAMP:20261214T093000Z
 DTSTART:20261214T093000
 DTEND:20261214T113000
-SUMMARY:Oral evidence · Scottish Affairs Committee
+SUMMARY:One-off: Edinburgh & Glasgow Fires · Scottish Affairs Committee
 LOCATION:Glasgow
 DESCRIPTION:Oral evidence session\, Scottish Affairs Committee.\nWitnesses
  : Professor Penny Macbeth (Glasgow School of Art)\; Terry Levinthal (Edin

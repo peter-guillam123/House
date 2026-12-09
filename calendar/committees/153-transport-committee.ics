@@ -17,4 +17,18 @@ DESCRIPTION:Oral evidence session\, Transport Committee.\nWitnesses: Justi
   Transport).\nhttps://api.parliament.uk/committees/events/28275
 URL:https://api.parliament.uk/committees/events/28275
 END:VEVENT
+BEGIN:VEVENT
+UID:house-committee-event-28276@house.peter-guillam123.github.io
+DTSTAMP:20261216T091500Z
+DTSTART:20261216T091500
+DTEND:20261216T120000
+SUMMARY:Work of the Secretary of State for Transport · Transport Committe
+ e
+LOCATION:The Thatcher Room\, Portcullis House
+DESCRIPTION:Oral evidence session\, Transport Committee.\nWitnesses: Rt Ho
+ n Heidi Alexander MP (Department for Transport)\; Jo Shanmugalingam CB (D
+ epartment for Transport).\nhttps://api.parliament.uk/committees/events/28
+ 276
+URL:https://api.parliament.uk/committees/events/28276
+END:VEVENT
 END:VCALENDAR

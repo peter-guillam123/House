@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//House//Committee calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appointment of Daniel E. Pinto to the Bank of England's Finan
+ cial Policy Committee · Treasury Committee
+X-WR-TIMEZONE:Europe/London
+BEGIN:VEVENT
+UID:house-committee-event-29057@house.peter-guillam123.github.io
+DTSTAMP:20261215T094500Z
+DTSTART:20261215T094500
+DTEND:20261215T123000
+SUMMARY:Appointment of Daniel E. Pinto to the Bank of England's Financial 
+ Policy Committee · Treasury Committee
+LOCATION:The Thatcher Room\, Portcullis House
+DESCRIPTION:Oral evidence session\, Treasury Committee.\nWitnesses: Daniel
+  E. Pinto (Financial Policy Committee\, Bank of England).\nhttps://api.pa
+ rliament.uk/committees/events/29057
+URL:https://api.parliament.uk/committees/events/29057
+END:VEVENT
+END:VCALENDAR

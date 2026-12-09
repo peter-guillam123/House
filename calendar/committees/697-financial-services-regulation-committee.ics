@@ -20,4 +20,16 @@ DESCRIPTION:Oral evidence session\, Financial Services Regulation Committe
  ps://api.parliament.uk/committees/events/28998
 URL:https://api.parliament.uk/committees/events/28998
 END:VEVENT
+BEGIN:VEVENT
+UID:house-committee-event-29070@house.peter-guillam123.github.io
+DTSTAMP:20270106T100000Z
+DTSTART:20270106T100000
+DTEND:20270106T110000
+SUMMARY:Oral evidence · Financial Services Regulation Committee
+LOCATION:To be confirmed
+DESCRIPTION:Oral evidence session\, Financial Services Regulation Committe
+ e.\nWitnesses to be announced.\nhttps://api.parliament.uk/committees/even
+ ts/29070
+URL:https://api.parliament.uk/committees/events/29070
+END:VEVENT
 END:VCALENDAR

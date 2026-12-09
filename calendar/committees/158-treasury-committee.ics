@@ -18,4 +18,29 @@ DESCRIPTION:Oral evidence session\, Treasury Committee.\nWitnesses: Dr Dav
  ss (PGIM Credit).\nhttps://api.parliament.uk/committees/events/28991
 URL:https://api.parliament.uk/committees/events/28991
 END:VEVENT
+BEGIN:VEVENT
+UID:house-committee-event-29057@house.peter-guillam123.github.io
+DTSTAMP:20261215T094500Z
+DTSTART:20261215T094500
+DTEND:20261215T123000
+SUMMARY:Appointment of Daniel E. Pinto to the Bank of England's Financial 
+ Policy Committee · Treasury Committee
+LOCATION:The Thatcher Room\, Portcullis House
+DESCRIPTION:Oral evidence session\, Treasury Committee.\nWitnesses: Daniel
+  E. Pinto (Financial Policy Committee\, Bank of England).\nhttps://api.pa
+ rliament.uk/committees/events/29057
+URL:https://api.parliament.uk/committees/events/29057
+END:VEVENT
+BEGIN:VEVENT
+UID:house-committee-event-29058@house.peter-guillam123.github.io
+DTSTAMP:20261216T141500Z
+DTSTART:20261216T141500
+DTEND:20261216T163000
+SUMMARY:Work of the Financial Conduct Authority · Treasury Committee
+LOCATION:The Grimond Room\, Portcullis House
+DESCRIPTION:Oral evidence session\, Treasury Committee.\nWitnesses: Nikhil
+  Rathi (Financial Conduct Authority)\; Ashley Alder (Financial Conduct Au
+ thority).\nhttps://api.parliament.uk/committees/events/29058
+URL:https://api.parliament.uk/committees/events/29058
+END:VEVENT
 END:VCALENDAR
