@@ -6,22 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:House · Northern Ireland Affairs Committee
 X-WR-TIMEZONE:Europe/London
 BEGIN:VEVENT
-UID:house-committee-event-28788@house.peter-guillam123.github.io
-DTSTAMP:20261209T093000Z
-DTSTART:20261209T093000
-DTEND:20261209T120000
-SUMMARY:Support for ethnic minority communities in Northern Ireland · Nor
- thern Ireland Affairs Committee
-LOCATION:The Wilson Room\, Portcullis House
-DESCRIPTION:Oral evidence session\, Northern Ireland Affairs Committee.\nW
- itnesses: Dr Gillian Kane (Ulster University School of Law)\; Michaela Ra
- fferty (Anaka Women's Collective)\; Patricia McKeown (UNISON)\; Twasul Mo
- hammed (Anaka Women's Collective)\; Ann Marie White (The Racial Equality 
- Subgroup)\; Takura Donald Makoni (The Racial Equality Subgroup).\nhttps:/
- /api.parliament.uk/committees/events/28788
-URL:https://api.parliament.uk/committees/events/28788
-END:VEVENT
-BEGIN:VEVENT
 UID:house-committee-event-28789@house.peter-guillam123.github.io
 DTSTAMP:20261216T091500Z
 DTSTART:20261216T091500

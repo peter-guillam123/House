@@ -1,7 +1,7 @@
 {
-"built": "2026-12-09",
+"built": "2026-12-10",
 "windowDays": 56,
-"sessions": 42,
+"sessions": 32,
 "all": "committees.ics",
 "committees": [
 {
@@ -114,7 +114,7 @@
 "name": "Communications and Digital Committee",
 "house": "Lords",
 "file": "committees/170-communications-and-digital-committee.ics",
-"upcoming": 2
+"upcoming": 1
 },
 {
 "id": 402,
@@ -205,7 +205,7 @@
 "name": "Energy Security and Net Zero Committee",
 "house": "Commons",
 "file": "committees/664-energy-security-and-net-zero-committee.ics",
-"upcoming": 2
+"upcoming": 1
 },
 {
 "id": 515,
@@ -261,7 +261,7 @@
 "name": "Financial Services Regulation Committee",
 "house": "Lords",
 "file": "committees/697-financial-services-regulation-committee.ics",
-"upcoming": 2
+"upcoming": 1
 },
 {
 "id": 410,
@@ -296,7 +296,7 @@
 "name": "Health and Social Care Committee",
 "house": "Commons",
 "file": "committees/81-health-and-social-care-committee.ics",
-"upcoming": 0
+"upcoming": 1
 },
 {
 "id": 597,
@@ -331,7 +331,7 @@
 "name": "Home Affairs Committee",
 "house": "Commons",
 "file": "committees/83-home-affairs-committee.ics",
-"upcoming": 0
+"upcoming": 1
 },
 {
 "id": 362,
@@ -345,14 +345,14 @@
 "name": "Housing, Communities and Local Government Committee",
 "house": "Commons",
 "file": "committees/17-housing-communities-and-local-government-committee.ics",
-"upcoming": 1
+"upcoming": 0
 },
 {
 "id": 93,
 "name": "Human Rights (Joint Committee)",
 "house": "Joint",
 "file": "committees/93-human-rights-joint-committee.ics",
-"upcoming": 1
+"upcoming": 0
 },
 {
 "id": 186,
@@ -439,13 +439,6 @@
 "upcoming": 0
 },
 {
-"id": 371,
-"name": "Lord Speaker's Advisory Panel on Works of Art",
-"house": "Lords",
-"file": "committees/371-lord-speaker-s-advisory-panel-on-works-of-art.ics",
-"upcoming": 0
-},
-{
 "id": 761,
 "name": "Malvern Hills Bill [HL] Committee",
 "house": "Lords",
@@ -492,7 +485,7 @@
 "name": "Northern Ireland Affairs Committee",
 "house": "Commons",
 "file": "committees/120-northern-ireland-affairs-committee.ics",
-"upcoming": 2
+"upcoming": 1
 },
 {
 "id": 769,
@@ -576,7 +569,7 @@
 "name": "Public Services Committee",
 "house": "Lords",
 "file": "committees/430-public-services-committee.ics",
-"upcoming": 2
+"upcoming": 1
 },
 {
 "id": 652,
@@ -611,14 +604,14 @@
 "name": "Science and Technology Committee (Commons)",
 "house": "Commons",
 "file": "committees/135-science-and-technology-committee-commons.ics",
-"upcoming": 0
+"upcoming": 1
 },
 {
 "id": 136,
 "name": "Scottish Affairs Committee",
 "house": "Commons",
 "file": "committees/136-scottish-affairs-committee.ics",
-"upcoming": 3
+"upcoming": 2
 },
 {
 "id": 255,
@@ -684,25 +677,18 @@
 "upcoming": 0
 },
 {
-"id": 421,
-"name": "Third Delegated Legislation Committee",
-"house": "Commons",
-"file": "committees/421-third-delegated-legislation-committee.ics",
-"upcoming": 0
-},
-{
 "id": 153,
 "name": "Transport Committee",
 "house": "Commons",
 "file": "committees/153-transport-committee.ics",
-"upcoming": 2
+"upcoming": 1
 },
 {
 "id": 158,
 "name": "Treasury Committee",
 "house": "Commons",
 "file": "committees/158-treasury-committee.ics",
-"upcoming": 3
+"upcoming": 2
 },
 {
 "id": 600,
@@ -716,53 +702,43 @@
 "name": "Welsh Affairs Committee",
 "house": "Commons",
 "file": "committees/162-welsh-affairs-committee.ics",
-"upcoming": 1
+"upcoming": 0
 },
 {
 "id": 328,
 "name": "Women and Equalities Committee",
 "house": "Commons",
 "file": "committees/328-women-and-equalities-committee.ics",
-"upcoming": 2
+"upcoming": 1
 },
 {
 "id": 164,
 "name": "Work and Pensions Committee",
 "house": "Commons",
 "file": "committees/164-work-and-pensions-committee.ics",
-"upcoming": 1
+"upcoming": 0
 }
 ],
 "events": [
-28275,
+27670,
 28276,
 28343,
-28388,
-28544,
+28420,
 28546,
 28547,
-28624,
 28636,
-28707,
 28708,
 28742,
 28744,
 28764,
-28788,
 28789,
 28942,
 28956,
-28961,
-28962,
+28957,
 28983,
-28988,
-28991,
-28993,
 28996,
-28998,
 29001,
 29004,
-29008,
 29009,
 29024,
 29033,

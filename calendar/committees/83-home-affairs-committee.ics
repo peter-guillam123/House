@@ -5,4 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:House · Home Affairs Committee
 X-WR-TIMEZONE:Europe/London
+BEGIN:VEVENT
+UID:house-committee-event-27670@house.peter-guillam123.github.io
+DTSTAMP:20261215T143000Z
+DTSTART:20261215T143000
+DTEND:20261215T163000
+SUMMARY:Work-based immigration · Home Affairs Committee
+LOCATION:The Grimond Room\, Portcullis House
+DESCRIPTION:Oral evidence session\, Home Affairs Committee.\nWitnesses: Pr
+ ofessor Alan Manning (London School of Economics (LSE))\; Professor Jonat
+ han Portes (Kings College London).\nhttps://api.parliament.uk/committees/
+ events/27670
+URL:https://api.parliament.uk/committees/events/27670
+END:VEVENT
 END:VCALENDAR

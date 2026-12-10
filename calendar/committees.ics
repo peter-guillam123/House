@@ -6,195 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:House · Committee oral evidence
 X-WR-TIMEZONE:Europe/London
 BEGIN:VEVENT
-UID:house-committee-event-28275@house.peter-guillam123.github.io
-DTSTAMP:20261209T091500Z
-DTSTART:20261209T091500
-DTEND:20261209T120000
-SUMMARY:Road Safety Strategy · Transport Committee
-LOCATION:Room 15\, Palace of Westminster
-DESCRIPTION:Oral evidence session\, Transport Committee.\nWitnesses: Justi
- n Madders MP (Department for Transport)\; Dr Cathy Miller (Department for
-  Transport).\nhttps://api.parliament.uk/committees/events/28275
-URL:https://api.parliament.uk/committees/events/28275
-END:VEVENT
-BEGIN:VEVENT
-UID:house-committee-event-28993@house.peter-guillam123.github.io
-DTSTAMP:20261209T091500Z
-DTSTART:20261209T091500
-DTEND:20261209T111500
-SUMMARY:Warm and comfortable homes · Energy Security and Net Zero Committ
- ee
-LOCATION:The Thatcher Room\, Portcullis House
-DESCRIPTION:Oral evidence session\, Energy Security and Net Zero Committee
- .\nWitnesses: Rachel Huxley (Wellcome Trust)\; Patricia Mulvey (Chartered
-  Institute of Architectural Technologists)\; Sharmain Solomon-Ameadah (Vi
- sion Incubator Ltd)\; Karen Barker (Citizens Advice)\; Achilleas Georgiou
-  (Mitsubishi Electric)\; Meghan Newman (Association for Decentralised Ene
- rgy).\nhttps://api.parliament.uk/committees/events/28993
-URL:https://api.parliament.uk/committees/events/28993
-END:VEVENT
-BEGIN:VEVENT
-UID:house-committee-event-28544@house.peter-guillam123.github.io
-DTSTAMP:20261209T093000Z
-DTSTART:20261209T093000
-DTEND:20261209T113000
-SUMMARY:The work of the department · Scottish Affairs Committee
-LOCATION:Room 16\, Palace of Westminster
-DESCRIPTION:Oral evidence session\, Scottish Affairs Committee.\nWitnesses
- : Rt Hon Douglas Alexander MP (Scotland Office)\; Fiona Mettam (Scotland 
- Office)\; Melanie Ward MP (Scotland Office)\; The Baroness Smith of Cluny
-  KC (Office of the Advocate General for Scotland)\; Jim Gaughan (Office o
- f the Advocate General for Scotland).\nhttps://api.parliament.uk/committe
- es/events/28544
-URL:https://api.parliament.uk/committees/events/28544
-END:VEVENT
-BEGIN:VEVENT
-UID:house-committee-event-28788@house.peter-guillam123.github.io
-DTSTAMP:20261209T093000Z
-DTSTART:20261209T093000
-DTEND:20261209T120000
-SUMMARY:Support for ethnic minority communities in Northern Ireland · Nor
- thern Ireland Affairs Committee
-LOCATION:The Wilson Room\, Portcullis House
-DESCRIPTION:Oral evidence session\, Northern Ireland Affairs Committee.\nW
- itnesses: Dr Gillian Kane (Ulster University School of Law)\; Michaela Ra
- fferty (Anaka Women's Collective)\; Patricia McKeown (UNISON)\; Twasul Mo
- hammed (Anaka Women's Collective)\; Ann Marie White (The Racial Equality 
- Subgroup)\; Takura Donald Makoni (The Racial Equality Subgroup).\nhttps:/
- /api.parliament.uk/committees/events/28788
-URL:https://api.parliament.uk/committees/events/28788
-END:VEVENT
-BEGIN:VEVENT
-UID:house-committee-event-28988@house.peter-guillam123.github.io
-DTSTAMP:20261209T093000Z
-DTSTART:20261209T093000
-DTEND:20261209T113000
-SUMMARY:Making PIP fit for purpose: The Timms Review · Work and Pensions 
- Committee
-LOCATION:Room 6\, Palace of Westminster
-DESCRIPTION:Oral evidence session\, Work and Pensions Committee.\nWitnesse
- s: Frankie Bowyer (Scope)\; Sam Thomas (Trussell)\; Rick Burgess (Greater
-  Manchester Coalition of Disabled People)\; Sophia Kleanthous (Disability
-  Rights UK)\; Tom Waters (Institute for Fiscal Studies)\; Louise Murphy (
- Resolution Foundation).\nhttps://api.parliament.uk/committees/events/2898
- 8
-URL:https://api.parliament.uk/committees/events/28988
-END:VEVENT
-BEGIN:VEVENT
-UID:house-committee-event-28962@house.peter-guillam123.github.io
-DTSTAMP:20261209T100000Z
-DTSTART:20261209T100000
-DTEND:20261209T113000
-SUMMARY:Overnight Visitor Levy · Housing\, Communities and Local Governme
- nt Committee
-LOCATION:The Grimond Room\, Portcullis House
-DESCRIPTION:Oral evidence session\, Housing\, Communities and Local Govern
- ment Committee.\nWitnesses: Helen Godwin (West of England Combined Author
- ity)\; Councillor Stephen Cowan (London Councils)\; Kirsty McLean (Liverp
- ool City Region Combined Authority)\; Gareth Young (Greater London Author
- ity)\; Luke Impett (Airbnb)\; Kate Nicholls (UK Hospitality)\; Owen Hazel
- l (Cornwall Chamber of Commerce)\; Elin Williamson (Edinburgh City Counci
- l)\; Councillor Jennifer Burch (Cardiff Council).\nhttps://api.parliament
- .uk/committees/events/28962
-URL:https://api.parliament.uk/committees/events/28962
-END:VEVENT
-BEGIN:VEVENT
-UID:house-committee-event-28998@house.peter-guillam123.github.io
-DTSTAMP:20261209T100000Z
-DTSTART:20261209T100000
-DTEND:20261209T120000
-SUMMARY:Regulatory sandboxes in financial services · Financial Services R
- egulation Committee
-LOCATION:Room 2\, Palace of Westminster
-DESCRIPTION:Oral evidence session\, Financial Services Regulation Committe
- e.\nWitnesses: Sarah Breeden (Bank of England)\; Sasha Mills (Bank of Eng
- land)\; Jessica Rusu (Financial Conduct Authority)\; Sheree Howard (Finan
- cial Conduct Authority)\; Colin Payne (Financial Conduct Authority).\nhtt
- ps://api.parliament.uk/committees/events/28998
-URL:https://api.parliament.uk/committees/events/28998
-END:VEVENT
-BEGIN:VEVENT
-UID:house-committee-event-28961@house.peter-guillam123.github.io
-DTSTAMP:20261209T103000Z
-DTSTART:20261209T103000
-DTEND:20261209T120000
-SUMMARY:The Online Safety Act: implementation and impact · Communications
-  and Digital Committee
-LOCATION:Room 4\, Palace of Westminster
-DESCRIPTION:Oral evidence session\, Communications and Digital Committee.\
- nWitnesses: Sir Ian Cheshire (Ofcom)\; Dame Melanie Dawes DCB (Ofcom).\nh
- ttps://api.parliament.uk/committees/events/28961
-URL:https://api.parliament.uk/committees/events/28961
-END:VEVENT
-BEGIN:VEVENT
-UID:house-committee-event-28707@house.peter-guillam123.github.io
-DTSTAMP:20261209T110000Z
-DTSTART:20261209T110000
-DTEND:20261209T123000
-SUMMARY:Children’s social care · Public Services Committee
-LOCATION:Room 3\, Palace of Westminster
-DESCRIPTION:Oral evidence session\, Public Services Committee.\nWitnesses:
-  Emmanuel Akpan-Inwang (The Lighthouse Pedagogy Trust)\; Shantel Thomas (
- British Association of Social Workers England)\; Susannah Bowyer (Researc
- h in Practice).\nhttps://api.parliament.uk/committees/events/28707
-URL:https://api.parliament.uk/committees/events/28707
-END:VEVENT
-BEGIN:VEVENT
-UID:house-committee-event-28991@house.peter-guillam123.github.io
-DTSTAMP:20261209T141500Z
-DTSTART:20261209T141500
-DTEND:20261209T163000
-SUMMARY:Bank of England monetary policy independence at 30: Still fit for 
- purpose? · Treasury Committee
-LOCATION:The Thatcher Room\, Portcullis House
-DESCRIPTION:Oral evidence session\, Treasury Committee.\nWitnesses: Dr Dav
- id Aikman (NIESR)\; Professor Jo Michell (UWE Bristol)\; Dr Katharine Nei
- ss (PGIM Credit).\nhttps://api.parliament.uk/committees/events/28991
-URL:https://api.parliament.uk/committees/events/28991
-END:VEVENT
-BEGIN:VEVENT
-UID:house-committee-event-29008@house.peter-guillam123.github.io
-DTSTAMP:20261209T141500Z
-DTSTART:20261209T141500
-DTEND:20261209T170000
-SUMMARY:Security\, safety and protest: the role of Human Rights · Human R
- ights (Joint Committee)
-LOCATION:Room 5\, Palace of Westminster
-DESCRIPTION:Oral evidence session\, Human Rights (Joint Committee).\nWitne
- sses: Dr Graeme Hayes (Aston University)\; Mr Tom Wainwright (Garden Cour
- t Chambers).\nhttps://api.parliament.uk/committees/events/29008
-URL:https://api.parliament.uk/committees/events/29008
-END:VEVENT
-BEGIN:VEVENT
-UID:house-committee-event-28624@house.peter-guillam123.github.io
-DTSTAMP:20261209T142000Z
-DTSTART:20261209T142000
-DTEND:20261209T163000
-SUMMARY:The violence against women and girls strategy · Women and Equalit
- ies Committee
-LOCATION:Room 15\, Palace of Westminster
-DESCRIPTION:Oral evidence session\, Women and Equalities Committee.\nWitne
- sses: Ciara Bergman (Rape Crisis)\; Bo Bottomley (Refuge)\; Sophie Mortim
- er (Revenge Porn Helpline).\nhttps://api.parliament.uk/committees/events/
- 28624
-URL:https://api.parliament.uk/committees/events/28624
-END:VEVENT
-BEGIN:VEVENT
-UID:house-committee-event-28388@house.peter-guillam123.github.io
-DTSTAMP:20261209T143000Z
-DTSTART:20261209T143000
-DTEND:20261209T170000
-SUMMARY:Working towards ending child poverty in Wales · Welsh Affairs Com
- mittee
-LOCATION:Room 16\, Palace of Westminster
-DESCRIPTION:Oral evidence session\, Welsh Affairs Committee.\nWitnesses: K
- irrin Spiby-Davidson (Trussell Trust)\; Professor Dan Bristow (Wales Cent
- re for Public Policy)\; Rowanne Willett (Policy in Practice)\; Jayne O'Ha
- ra (Citizens Advice Pembrokeshire).\nhttps://api.parliament.uk/committees
- /events/28388
-URL:https://api.parliament.uk/committees/events/28388
-END:VEVENT
-BEGIN:VEVENT
 UID:house-committee-event-28956@house.peter-guillam123.github.io
 DTSTAMP:20261210T100000Z
 DTSTART:20261210T100000
@@ -313,9 +124,9 @@ SUMMARY:National Youth Strategy: One year on · Digital\, Culture\, Media
  and Sport Committee
 LOCATION:Room 16\, Palace of Westminster
 DESCRIPTION:Oral evidence session\, Digital\, Culture\, Media and Sport Co
- mmittee.\nWitnesses: Koby Davis\; Serena Wiebe\; Laura Cunliffe-Hall (UK 
- Youth)\; Abbee McLatchie (National Youth Agency).\nhttps://api.parliament
- .uk/committees/events/28744
+ mmittee.\nWitnesses: Koby Davis\; Serena Wiebe BEM\; Laura Cunliffe-Hall 
+ (UK Youth)\; Abbee McLatchie (National Youth Agency).\nhttps://api.parlia
+ ment.uk/committees/events/28744
 URL:https://api.parliament.uk/committees/events/28744
 END:VEVENT
 BEGIN:VEVENT
@@ -361,9 +172,9 @@ SUMMARY:General Election Planning · Administration Committee
 LOCATION:Room 15\, Palace of Westminster
 DESCRIPTION:Oral evidence session\, Administration Committee.\nWitnesses: 
  Rt Hon Sir Mark Tami MP\; Wendy Chamberlain MP (Member of the House of Co
- mmons)\; Paul Holmes MP (House of Commons)\; John Pullinger CBE (Electora
- l Commission)\; Dr Rebecca McKee (Institute for Government).\nhttps://api
- .parliament.uk/committees/events/28343
+ mmons)\; Paul Holmes MP (House of Commons)\; Dr Rebecca McKee (Institute 
+ for Government)\; John Pullinger CB (Electoral Commission).\nhttps://api.
+ parliament.uk/committees/events/28343
 URL:https://api.parliament.uk/committees/events/28343
 END:VEVENT
 BEGIN:VEVENT
@@ -421,6 +232,19 @@ DESCRIPTION:Oral evidence session\, Modernisation Committee.\nWitnesses: E
 URL:https://api.parliament.uk/committees/events/28764
 END:VEVENT
 BEGIN:VEVENT
+UID:house-committee-event-27670@house.peter-guillam123.github.io
+DTSTAMP:20261215T143000Z
+DTSTART:20261215T143000
+DTEND:20261215T163000
+SUMMARY:Work-based immigration · Home Affairs Committee
+LOCATION:The Grimond Room\, Portcullis House
+DESCRIPTION:Oral evidence session\, Home Affairs Committee.\nWitnesses: Pr
+ ofessor Alan Manning (London School of Economics (LSE))\; Professor Jonat
+ han Portes (Kings College London).\nhttps://api.parliament.uk/committees/
+ events/27670
+URL:https://api.parliament.uk/committees/events/27670
+END:VEVENT
+BEGIN:VEVENT
 UID:house-committee-event-29055@house.peter-guillam123.github.io
 DTSTAMP:20261215T143000Z
 DTSTART:20261215T143000
@@ -429,8 +253,11 @@ SUMMARY:Employment rights · Business\, Innovation\, Science and Trade Com
  mittee
 LOCATION:The Wilson Room\, Portcullis House
 DESCRIPTION:Oral evidence session\, Business\, Innovation\, Science and Tr
- ade Committee.\nWitnesses to be announced.\nhttps://api.parliament.uk/com
- mittees/events/29055
+ ade Committee.\nWitnesses: Kate Dearden MP (Department for Business\, Inn
+ ovation\, Science and Trade)\; Mike Warren (Department for Business\, Inn
+ ovation\, Science and Trade)\; Rebecca Bradfield (Department for Business
+ \, Innovation\, Science and Trade)\; Lisa Pinney (Fair Work Agency).\nhtt
+ ps://api.parliament.uk/committees/events/29055
 URL:https://api.parliament.uk/committees/events/29055
 END:VEVENT
 BEGIN:VEVENT
@@ -474,6 +301,38 @@ DESCRIPTION:Oral evidence session\, Energy Security and Net Zero Committee
  .\nWitnesses: Dan McGrail (GB Energy)\; Alwyn Poulter (GB Energy).\nhttps
  ://api.parliament.uk/committees/events/28996
 URL:https://api.parliament.uk/committees/events/28996
+END:VEVENT
+BEGIN:VEVENT
+UID:house-committee-event-28420@house.peter-guillam123.github.io
+DTSTAMP:20261216T093000Z
+DTSTART:20261216T093000
+DTEND:20261216T120000
+SUMMARY:Low-energy computing · Science and Technology Committee (Commons)
+LOCATION:Room 8\, Palace of Westminster
+DESCRIPTION:Oral evidence session\, Science and Technology Committee (Comm
+ ons).\nWitnesses: Rt Hon Kanishka Narayan MP (Cabinet Office and the Depa
+ rtment for Business\, Innovation\, Science and Trade)\; Professor Charlot
+ te Deane MBE (Engineering and Physical Sciences Research Council (EPSRC))
+ .\nhttps://api.parliament.uk/committees/events/28420
+URL:https://api.parliament.uk/committees/events/28420
+END:VEVENT
+BEGIN:VEVENT
+UID:house-committee-event-28957@house.peter-guillam123.github.io
+DTSTAMP:20261216T093000Z
+DTSTART:20261216T093000
+DTEND:20261216T114000
+SUMMARY:Primodos · Health and Social Care Committee
+LOCATION:The Grimond Room\, Portcullis House
+DESCRIPTION:Oral evidence session\, Health and Social Care Committee.\nWit
+ nesses: Jason Farrell (Sky News)\; Marie Lyon (Association for Children D
+ amaged by Hormone Pregnancy Tests)\; Professor Neil Vargesson (University
+  of Aberdeen)\; Professor Henrietta Hughes (NHS England)\; The Rt Hon Dam
+ e Diana Johnson DBE MP (Department for Health and Social Care)\; Dr Steph
+ anie Millican (Medicines and Healthcare products Regulatory Agency (MHRA)
+ )\; Professor Sir Munir Pirmohamed (Commission on Human Medicines)\; Will
+ iam Vineall (Department of Health and Social Care).\nhttps://api.parliame
+ nt.uk/committees/events/28957
+URL:https://api.parliament.uk/committees/events/28957
 END:VEVENT
 BEGIN:VEVENT
 UID:house-committee-event-28742@house.peter-guillam123.github.io
@@ -551,8 +410,8 @@ DTEND:20261216T163000
 SUMMARY:The dual role of the Lord Advocate · Scottish Affairs Committee
 LOCATION:The Wilson Room\, Portcullis House
 DESCRIPTION:Oral evidence session\, Scottish Affairs Committee.\nWitnesses
- : The Rt Hon Ruth Charteris KC\; John Logue (Crown Office and Procurator 
- Fiscal Service).\nhttps://api.parliament.uk/committees/events/28547
+ : John Logue (Crown Office and Procurator Fiscal Service)\; Rt Hon Ruth C
+ harteris KC.\nhttps://api.parliament.uk/committees/events/28547
 URL:https://api.parliament.uk/committees/events/28547
 END:VEVENT
 BEGIN:VEVENT
