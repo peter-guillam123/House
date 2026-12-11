@@ -9,12 +9,12 @@ BEGIN:VEVENT
 UID:house-committee-event-28996@house.peter-guillam123.github.io
 DTSTAMP:20261216T091500Z
 DTSTART:20261216T091500
-DTEND:20261216T104500
+DTEND:20261216T113000
 SUMMARY:Work of GB Energy · Energy Security and Net Zero Committee
 LOCATION:The Wilson Room\, Portcullis House
 DESCRIPTION:Oral evidence session\, Energy Security and Net Zero Committee
- .\nWitnesses: Dan McGrail (GB Energy)\; Alwyn Poulter (GB Energy).\nhttps
- ://api.parliament.uk/committees/events/28996
+ .\nWitnesses: Dan McGrail (GB Energy)\; Alwyn Poulter (GB Energy)\; Kayte
+  O'Neill (NESO).\nhttps://api.parliament.uk/committees/events/28996
 URL:https://api.parliament.uk/committees/events/28996
 END:VEVENT
 END:VCALENDAR

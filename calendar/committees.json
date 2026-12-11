@@ -1,7 +1,7 @@
 {
-"built": "2026-12-10",
+"built": "2026-12-11",
 "windowDays": 56,
-"sessions": 32,
+"sessions": 35,
 "all": "committees.ics",
 "committees": [
 {
@@ -23,7 +23,7 @@
 "name": "Backbench Business Committee",
 "house": "Commons",
 "file": "committees/202-backbench-business-committee.ics",
-"upcoming": 0
+"upcoming": 1
 },
 {
 "id": 682,
@@ -191,7 +191,7 @@
 "name": "Economic Affairs Committee",
 "house": "Lords",
 "file": "committees/175-economic-affairs-committee.ics",
-"upcoming": 0
+"upcoming": 1
 },
 {
 "id": 203,
@@ -380,7 +380,7 @@
 "name": "International Development Committee",
 "house": "Commons",
 "file": "committees/98-international-development-committee.ics",
-"upcoming": 0
+"upcoming": 1
 },
 {
 "id": 347,
@@ -555,7 +555,7 @@
 "name": "Public Accounts Committee",
 "house": "Commons",
 "file": "committees/127-public-accounts-committee.ics",
-"upcoming": 2
+"upcoming": 1
 },
 {
 "id": 327,
@@ -709,7 +709,7 @@
 "name": "Women and Equalities Committee",
 "house": "Commons",
 "file": "committees/328-women-and-equalities-committee.ics",
-"upcoming": 1
+"upcoming": 2
 },
 {
 "id": 164,
@@ -733,13 +733,13 @@
 28764,
 28789,
 28942,
-28956,
 28957,
 28983,
 28996,
 29001,
 29004,
 29009,
+29010,
 29024,
 29033,
 29035,
@@ -751,6 +751,9 @@
 29055,
 29057,
 29058,
-29070
+29061,
+29070,
+29128,
+29129
 ]
 }
