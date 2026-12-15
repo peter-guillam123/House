@@ -1,7 +1,7 @@
 {
-"built": "2026-12-13",
+"built": "2026-12-15",
 "windowDays": 56,
-"sessions": 35,
+"sessions": 34,
 "all": "committees.ics",
 "committees": [
 {
@@ -184,7 +184,7 @@
 "name": "Draft Conversion Practices Bill (Joint Committee)",
 "house": "Joint",
 "file": "committees/851-draft-conversion-practices-bill-joint-committee.ics",
-"upcoming": 1
+"upcoming": 0
 },
 {
 "id": 175,
@@ -262,13 +262,6 @@
 "house": "Lords",
 "file": "committees/697-financial-services-regulation-committee.ics",
 "upcoming": 1
-},
-{
-"id": 410,
-"name": "First Delegated Legislation Committee",
-"house": "Commons",
-"file": "committees/410-first-delegated-legislation-committee.ics",
-"upcoming": 0
 },
 {
 "id": 78,
@@ -366,7 +359,7 @@
 "name": "Industry and Regulators Committee",
 "house": "Lords",
 "file": "committees/517-industry-and-regulators-committee.ics",
-"upcoming": 0
+"upcoming": 1
 },
 {
 "id": 448,
@@ -464,7 +457,7 @@
 "name": "National Policy Statement for Data Centres Committee",
 "house": "Commons",
 "file": "committees/862-national-policy-statement-for-data-centres-committee.ics",
-"upcoming": 1
+"upcoming": 0
 },
 {
 "id": 832,
@@ -555,7 +548,7 @@
 "name": "Public Accounts Committee",
 "house": "Commons",
 "file": "committees/127-public-accounts-committee.ics",
-"upcoming": 1
+"upcoming": 2
 },
 {
 "id": 327,
@@ -611,7 +604,7 @@
 "name": "Scottish Affairs Committee",
 "house": "Commons",
 "file": "committees/136-scottish-affairs-committee.ics",
-"upcoming": 2
+"upcoming": 1
 },
 {
 "id": 255,
@@ -724,7 +717,6 @@
 28276,
 28343,
 28420,
-28546,
 28547,
 28636,
 28708,
@@ -732,9 +724,7 @@
 28744,
 28764,
 28789,
-28942,
 28957,
-28983,
 28996,
 29001,
 29004,
@@ -746,7 +736,6 @@
 29037,
 29038,
 29047,
-29048,
 29050,
 29055,
 29057,
@@ -754,6 +743,9 @@
 29061,
 29070,
 29128,
-29129
+29129,
+29138,
+29139,
+29151
 ]
 }

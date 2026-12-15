@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//House//Committee calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Foundational Chemicals and Materials · Industry and Regulato
+ rs Committee
+X-WR-TIMEZONE:Europe/London
+BEGIN:VEVENT
+UID:house-committee-event-29151@house.peter-guillam123.github.io
+DTSTAMP:20270105T111000Z
+DTSTART:20270105T111000
+DTEND:20270105T130000
+SUMMARY:Foundational Chemicals and Materials · Industry and Regulators Co
+ mmittee
+LOCATION:to be confirmed
+DESCRIPTION:Oral evidence session\, Industry and Regulators Committee.\nWi
+ tnesses to be announced.\nhttps://api.parliament.uk/committees/events/291
+ 51
+URL:https://api.parliament.uk/committees/events/29151
+END:VEVENT
+END:VCALENDAR

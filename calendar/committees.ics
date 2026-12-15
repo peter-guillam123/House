@@ -6,66 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:House · Committee oral evidence
 X-WR-TIMEZONE:Europe/London
 BEGIN:VEVENT
-UID:house-committee-event-28546@house.peter-guillam123.github.io
-DTSTAMP:20261214T093000Z
-DTSTART:20261214T093000
-DTEND:20261214T113000
-SUMMARY:One-off: Edinburgh & Glasgow Fires · Scottish Affairs Committee
-LOCATION:Glasgow
-DESCRIPTION:Oral evidence session\, Scottish Affairs Committee.\nWitnesses
- : Professor Penny Macbeth (Glasgow School of Art)\; Terry Levinthal (Edin
- burgh World Heritage)\; Niall Murphy (Glasgow City Heritage Trust).\nhttp
- s://api.parliament.uk/committees/events/28546
-URL:https://api.parliament.uk/committees/events/28546
-END:VEVENT
-BEGIN:VEVENT
-UID:house-committee-event-28983@house.peter-guillam123.github.io
-DTSTAMP:20261214T153000Z
-DTSTART:20261214T153000
-DTEND:20261214T173000
-SUMMARY:Affordability of the Defence Investment Plan · Public Accounts Co
- mmittee
-LOCATION:Room 8\, Palace of Westminster
-DESCRIPTION:Oral evidence session\, Public Accounts Committee.\nWitnesses:
-  Jeremy Pocklington CB (Ministry of Defence)\; Aneen Blackmore (Ministry 
- of Defence)\; Rupert Pearce (Ministry of Defence)\; Air Marshal Tim Jones
-  CBE (Ministry of Defence).\nhttps://api.parliament.uk/committees/events/
- 28983
-URL:https://api.parliament.uk/committees/events/28983
-END:VEVENT
-BEGIN:VEVENT
-UID:house-committee-event-28942@house.peter-guillam123.github.io
-DTSTAMP:20261214T160000Z
-DTSTART:20261214T160000
-DTEND:20261214T180000
-SUMMARY:Scrutiny of the draft National Policy Statement for Data Centres 
- · National Policy Statement for Data Centres Committee
-LOCATION:The Boothroyd Room\, Portcullis House
-DESCRIPTION:Oral evidence session\, National Policy Statement for Data Cen
- tres Committee.\nWitnesses: Professor Aoife Foley (The University of Manc
- hester)\; Richard Thompson (Environment Agency)\; Sunny Hundal (Cheap Cle
- an Energy Alliance)\; Niamh Gallagher (Amazon)\; Mark Lee (Deep Green)\; 
- Maurice Mortell (Digital Infrastructure Ireland).\nhttps://api.parliament
- .uk/committees/events/28942
-URL:https://api.parliament.uk/committees/events/28942
-END:VEVENT
-BEGIN:VEVENT
-UID:house-committee-event-29048@house.peter-guillam123.github.io
-DTSTAMP:20261214T161500Z
-DTSTART:20261214T161500
-DTEND:20261214T181000
-SUMMARY:Draft Conversion Practices Bill · Draft Conversion Practices Bill
-  (Joint Committee)
-LOCATION:Room 4\, Palace of Westminster
-DESCRIPTION:Oral evidence session\, Draft Conversion Practices Bill (Joint
-  Committee).\nWitnesses: Dr Mary-Ann Stephenson (Equality and Human Right
- s Commission (EHRC))\; Penny Hobman (Equality and Human Rights Commission
-  (EHRC))\; Rt Hon Bridget Phillipson MP (Ministry of Housing\, Communitie
- s and Local Government)\; Kay Withers (Ministry of Housing\, Communities 
- and Local Government).\nhttps://api.parliament.uk/committees/events/29048
-URL:https://api.parliament.uk/committees/events/29048
-END:VEVENT
-BEGIN:VEVENT
 UID:house-committee-event-29033@house.peter-guillam123.github.io
 DTSTAMP:20261215T093000Z
 DTSTART:20261215T093000
@@ -121,10 +61,10 @@ SUMMARY:Biosecurity and animal welfare · Environment\, Food and Rural Aff
 LOCATION:The Macmillan Room\, Portcullis House
 DESCRIPTION:Oral evidence session\, Environment\, Food and Rural Affairs C
  ommittee.\nWitnesses: Baroness Hayman of Ullock (Department for Environme
- nt\, Food and Rural Affairs)\; Emma Bourne OBE (Department for Environmen
- t\, Food and Rural Affairs)\; Dr Christine Middlemiss (Department for Env
- ironment\, Food and Rural Affairs).\nhttps://api.parliament.uk/committees
- /events/29001
+ nt\, Food and Rural Affairs)\; Dr Christine Middlemiss (Department for En
+ vironment\, Food and Rural Affairs)\; Dr Rachel Irving (Department for En
+ vironment\, Food and Rural Affairs).\nhttps://api.parliament.uk/committee
+ s/events/29001
 URL:https://api.parliament.uk/committees/events/29001
 END:VEVENT
 BEGIN:VEVENT
@@ -297,7 +237,8 @@ SUMMARY:Work of GB Energy · Energy Security and Net Zero Committee
 LOCATION:The Wilson Room\, Portcullis House
 DESCRIPTION:Oral evidence session\, Energy Security and Net Zero Committee
  .\nWitnesses: Dan McGrail (GB Energy)\; Alwyn Poulter (GB Energy)\; Kayte
-  O'Neill (NESO).\nhttps://api.parliament.uk/committees/events/28996
+  O'Neill (NESO)\; Dr Paul Golby (NESO).\nhttps://api.parliament.uk/commit
+ tees/events/28996
 URL:https://api.parliament.uk/committees/events/28996
 END:VEVENT
 BEGIN:VEVENT
@@ -415,6 +356,19 @@ DESCRIPTION:Oral evidence session\, Scottish Affairs Committee.\nWitnesses
 URL:https://api.parliament.uk/committees/events/28547
 END:VEVENT
 BEGIN:VEVENT
+UID:house-committee-event-29151@house.peter-guillam123.github.io
+DTSTAMP:20270105T111000Z
+DTSTART:20270105T111000
+DTEND:20270105T130000
+SUMMARY:Foundational Chemicals and Materials · Industry and Regulators Co
+ mmittee
+LOCATION:to be confirmed
+DESCRIPTION:Oral evidence session\, Industry and Regulators Committee.\nWi
+ tnesses to be announced.\nhttps://api.parliament.uk/committees/events/291
+ 51
+URL:https://api.parliament.uk/committees/events/29151
+END:VEVENT
+BEGIN:VEVENT
 UID:house-committee-event-29070@house.peter-guillam123.github.io
 DTSTAMP:20270106T100000Z
 DTSTART:20270106T100000
@@ -450,6 +404,20 @@ DESCRIPTION:Oral evidence session\, Women and Equalities Committee.\nWitne
  on Friend)\; Professor David Wood (Advisory Council on the Misuse of Drug
  s).\nhttps://api.parliament.uk/committees/events/29010
 URL:https://api.parliament.uk/committees/events/29010
+END:VEVENT
+BEGIN:VEVENT
+UID:house-committee-event-29138@house.peter-guillam123.github.io
+DTSTAMP:20270111T153000Z
+DTSTART:20270111T153000
+DTEND:20270111T173000
+SUMMARY:DWP follow-up: Autumn 2026 · Public Accounts Committee
+LOCATION:Physical
+DESCRIPTION:Oral evidence session\, Public Accounts Committee.\nWitnesses:
+  Dame Sarah Healey DCB CVO (Department of Work and Pensions)\; Neil Couli
+ ng CBE (Department of Work and Pensions)\; Sarah Homer (Department of Wor
+ k and Pensions)\; Helen Wylie (Department of Work and Pensions).\nhttps:/
+ /api.parliament.uk/committees/events/29138
+URL:https://api.parliament.uk/committees/events/29138
 END:VEVENT
 BEGIN:VEVENT
 UID:house-committee-event-29004@house.peter-guillam123.github.io
@@ -488,6 +456,20 @@ DESCRIPTION:Oral evidence session\, Communications and Digital Committee.\
  nWitnesses to be announced.\nhttps://api.parliament.uk/committees/events/
  29035
 URL:https://api.parliament.uk/committees/events/29035
+END:VEVENT
+BEGIN:VEVENT
+UID:house-committee-event-29139@house.peter-guillam123.github.io
+DTSTAMP:20270114T100000Z
+DTSTART:20270114T100000
+DTEND:20270114T120000
+SUMMARY:The higher education sector's financial crisis · Public Accounts 
+ Committee
+LOCATION:Physical
+DESCRIPTION:Oral evidence session\, Public Accounts Committee.\nWitnesses:
+  Simon Ridley (Department for Education)\; Ruth Hannant (Office for Stude
+ nts)\; Patrick Curry (Department for Education)\; Philippa Pickford (Offi
+ ce for Students).\nhttps://api.parliament.uk/committees/events/29139
+URL:https://api.parliament.uk/committees/events/29139
 END:VEVENT
 BEGIN:VEVENT
 UID:house-committee-event-29128@house.peter-guillam123.github.io

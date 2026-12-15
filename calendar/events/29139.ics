@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//House//Committee calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:The higher education sector's financial crisis · Public Acco
+ unts Committee
+X-WR-TIMEZONE:Europe/London
+BEGIN:VEVENT
+UID:house-committee-event-29139@house.peter-guillam123.github.io
+DTSTAMP:20270114T100000Z
+DTSTART:20270114T100000
+DTEND:20270114T120000
+SUMMARY:The higher education sector's financial crisis · Public Accounts 
+ Committee
+LOCATION:Physical
+DESCRIPTION:Oral evidence session\, Public Accounts Committee.\nWitnesses:
+  Simon Ridley (Department for Education)\; Ruth Hannant (Office for Stude
+ nts)\; Patrick Curry (Department for Education)\; Philippa Pickford (Offi
+ ce for Students).\nhttps://api.parliament.uk/committees/events/29139
+URL:https://api.parliament.uk/committees/events/29139
+END:VEVENT
+END:VCALENDAR
