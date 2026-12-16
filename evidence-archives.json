@@ -3,9 +3,9 @@
     "url": "evidence-index.json",
     "label": "Last 90 days",
     "windowDays": 90,
-    "sessionCount": 408,
+    "sessionCount": 413,
     "buildDate": "2026-12-16",
-    "size": 29524466
+    "size": 29834774
   },
   "quarters": [
     {
