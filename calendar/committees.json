@@ -1,7 +1,7 @@
 {
-"built": "2026-12-15",
+"built": "2026-12-16",
 "windowDays": 56,
-"sessions": 34,
+"sessions": 22,
 "all": "committees.ics",
 "committees": [
 {
@@ -9,7 +9,7 @@
 "name": "Administration Committee",
 "house": "Commons",
 "file": "committees/2-administration-committee.ics",
-"upcoming": 1
+"upcoming": 0
 },
 {
 "id": 169,
@@ -23,7 +23,7 @@
 "name": "Backbench Business Committee",
 "house": "Commons",
 "file": "committees/202-backbench-business-committee.ics",
-"upcoming": 1
+"upcoming": 0
 },
 {
 "id": 682,
@@ -44,7 +44,7 @@
 "name": "Business, Innovation, Science and Trade Committee",
 "house": "Commons",
 "file": "committees/365-business-innovation-science-and-trade-committee.ics",
-"upcoming": 1
+"upcoming": 0
 },
 {
 "id": 783,
@@ -149,7 +149,7 @@
 "name": "Defence Committee",
 "house": "Commons",
 "file": "committees/24-defence-committee.ics",
-"upcoming": 1
+"upcoming": 0
 },
 {
 "id": 343,
@@ -170,7 +170,7 @@
 "name": "Digital, Culture, Media and Sport Committee",
 "house": "Commons",
 "file": "committees/378-digital-culture-media-and-sport-committee.ics",
-"upcoming": 1
+"upcoming": 0
 },
 {
 "id": 831,
@@ -198,7 +198,7 @@
 "name": "Education Committee",
 "house": "Commons",
 "file": "committees/203-education-committee.ics",
-"upcoming": 1
+"upcoming": 0
 },
 {
 "id": 664,
@@ -219,7 +219,7 @@
 "name": "Environment, Food and Rural Affairs Committee",
 "house": "Commons",
 "file": "committees/52-environment-food-and-rural-affairs-committee.ics",
-"upcoming": 1
+"upcoming": 0
 },
 {
 "id": 62,
@@ -233,7 +233,7 @@
 "name": "European Affairs Committee",
 "house": "Lords",
 "file": "committees/516-european-affairs-committee.ics",
-"upcoming": 0
+"upcoming": 1
 },
 {
 "id": 230,
@@ -268,7 +268,7 @@
 "name": "Foreign Affairs Committee",
 "house": "Commons",
 "file": "committees/78-foreign-affairs-committee.ics",
-"upcoming": 1
+"upcoming": 0
 },
 {
 "id": 811,
@@ -324,7 +324,7 @@
 "name": "Home Affairs Committee",
 "house": "Commons",
 "file": "committees/83-home-affairs-committee.ics",
-"upcoming": 1
+"upcoming": 0
 },
 {
 "id": 362,
@@ -415,7 +415,7 @@
 "name": "Liaison Committee (Lords)",
 "house": "Lords",
 "file": "committees/187-liaison-committee-lords.ics",
-"upcoming": 1
+"upcoming": 0
 },
 {
 "id": 841,
@@ -429,6 +429,13 @@
 "name": "Liaison Sub-Committee on National Policy Statements",
 "house": "Commons",
 "file": "committees/596-liaison-sub-committee-on-national-policy-statements.ics",
+"upcoming": 0
+},
+{
+"id": 371,
+"name": "Lord Speaker's Advisory Panel on Works of Art",
+"house": "Lords",
+"file": "committees/371-lord-speaker-s-advisory-panel-on-works-of-art.ics",
 "upcoming": 0
 },
 {
@@ -450,7 +457,7 @@
 "name": "Modernisation Committee",
 "house": "Commons",
 "file": "committees/736-modernisation-committee.ics",
-"upcoming": 1
+"upcoming": 0
 },
 {
 "id": 862,
@@ -565,13 +572,6 @@
 "upcoming": 1
 },
 {
-"id": 652,
-"name": "Restoration and Renewal Programme Board",
-"house": "Joint",
-"file": "committees/652-restoration-and-renewal-programme-board.ics",
-"upcoming": 0
-},
-{
 "id": 821,
 "name": "Retirement and Participation Committee",
 "house": "Lords",
@@ -590,7 +590,7 @@
 "name": "Science and Technology Committee",
 "house": "Lords",
 "file": "committees/193-science-and-technology-committee.ics",
-"upcoming": 1
+"upcoming": 0
 },
 {
 "id": 135,
@@ -681,7 +681,7 @@
 "name": "Treasury Committee",
 "house": "Commons",
 "file": "committees/158-treasury-committee.ics",
-"upcoming": 2
+"upcoming": 1
 },
 {
 "id": 600,
@@ -713,39 +713,27 @@
 }
 ],
 "events": [
-27670,
 28276,
-28343,
 28420,
 28547,
-28636,
 28708,
 28742,
-28744,
-28764,
 28789,
 28957,
 28996,
-29001,
 29004,
 29009,
 29010,
 29024,
-29033,
 29035,
-29037,
-29038,
-29047,
 29050,
-29055,
-29057,
 29058,
-29061,
 29070,
 29128,
 29129,
 29138,
 29139,
-29151
+29151,
+29162
 ]
 }

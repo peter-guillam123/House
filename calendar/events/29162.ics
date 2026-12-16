@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//House//Committee calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UK touring artists in the EU · European Affairs Committee
+X-WR-TIMEZONE:Europe/London
+BEGIN:VEVENT
+UID:house-committee-event-29162@house.peter-guillam123.github.io
+DTSTAMP:20270119T110000Z
+DTSTART:20270119T110000
+DTEND:20270119T133000
+SUMMARY:UK touring artists in the EU · European Affairs Committee
+LOCATION:To be confirmed
+DESCRIPTION:Oral evidence session\, European Affairs Committee.\nWitnesses
+ : Rt Hon Ian Murray MP\, Minister of State  (Minister for Creative Indust
+ ries\, Media and  Online Safety)\, DCMS (Department for Digital\, Culture
+ \, Media and Sport (DCMS)).\nhttps://api.parliament.uk/committees/events/
+ 29162
+URL:https://api.parliament.uk/committees/events/29162
+END:VEVENT
+END:VCALENDAR

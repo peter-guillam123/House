@@ -5,25 +5,4 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:House · Business\, Innovation\, Science and Trade Committee
 X-WR-TIMEZONE:Europe/London
-BEGIN:VEVENT
-UID:house-committee-event-29055@house.peter-guillam123.github.io
-DTSTAMP:20261215T143000Z
-DTSTART:20261215T143000
-DTEND:20261215T163000
-SUMMARY:Employment rights · Business\, Innovation\, Science and Trade Com
- mittee
-LOCATION:The Wilson Room\, Portcullis House
-DESCRIPTION:Oral evidence session\, Business\, Innovation\, Science and Tr
- ade Committee.\nWitnesses: Kate Dearden MP (Department for Business\, Inn
- ovation\, Science and Trade)\; Mike Warren (Department for Business\, Inn
- ovation\, Science and Trade)\; Rebecca Bradfield (Department for Business
- \, Innovation\, Science and Trade)\; Lisa Pinney (Fair Work Agency)\; Nia
- ll Mackenzie (Acas (the Advisory\, Conciliation and Arbitration Service))
- \; Annabel Burns (HM Courts and Tribunals Service)\; Mike Clancy (Prospec
- t)\; Kathleen Healy (Employment Lawyers Association)\; Tim Sharp (Trades 
- Union Congress)\; Raymond Bottone (National Hair and Beauty Federation)\;
-  Rico Wojtulewicz (National Federation of Builders)\; Justin Clarke (DPD)
- .\nhttps://api.parliament.uk/committees/events/29055
-URL:https://api.parliament.uk/committees/events/29055
-END:VEVENT
 END:VCALENDAR
