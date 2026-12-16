@@ -1,7 +1,7 @@
 {
 "built": "2026-12-16",
 "windowDays": 56,
-"sessions": 22,
+"sessions": 23,
 "all": "committees.ics",
 "committees": [
 {
@@ -23,7 +23,7 @@
 "name": "Backbench Business Committee",
 "house": "Commons",
 "file": "committees/202-backbench-business-committee.ics",
-"upcoming": 0
+"upcoming": 1
 },
 {
 "id": 682,
@@ -733,6 +733,7 @@
 29129,
 29138,
 29139,
+29148,
 29151,
 29162
 ]

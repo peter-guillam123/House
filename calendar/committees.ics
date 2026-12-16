@@ -101,7 +101,7 @@ DTSTAMP:20261216T110000Z
 DTSTART:20261216T110000
 DTEND:20261216T123000
 SUMMARY:Children’s social care · Public Services Committee
-LOCATION:Room 1\, Palace of Westminster
+LOCATION:Room 2\, Palace of Westminster
 DESCRIPTION:Oral evidence session\, Public Services Committee.\nWitnesses:
   Josh MacAlister MP (Department for Education).\nhttps://api.parliament.u
  k/committees/events/28708
@@ -175,6 +175,18 @@ DESCRIPTION:Oral evidence session\, Industry and Regulators Committee.\nWi
  tnesses to be announced.\nhttps://api.parliament.uk/committees/events/291
  51
 URL:https://api.parliament.uk/committees/events/29151
+END:VEVENT
+BEGIN:VEVENT
+UID:house-committee-event-29148@house.peter-guillam123.github.io
+DTSTAMP:20270105T171500Z
+DTSTART:20270105T171500
+DTEND:20270105T180000
+SUMMARY:Proposals for backbench debates · Backbench Business Committee
+LOCATION:TBC
+DESCRIPTION:Oral evidence session\, Backbench Business Committee.\nWitness
+ es: Members of Parliament (House of Commons).\nhttps://api.parliament.uk/
+ committees/events/29148
+URL:https://api.parliament.uk/committees/events/29148
 END:VEVENT
 BEGIN:VEVENT
 UID:house-committee-event-29070@house.peter-guillam123.github.io
