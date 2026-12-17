@@ -236,10 +236,24 @@
 "upcoming": 1
 },
 {
+"id": 863,
+"name": "Finance Bill",
+"house": "Commons",
+"file": "committees/863-finance-bill.ics",
+"upcoming": 0
+},
+{
 "id": 230,
 "name": "Finance Bill Sub-Committee",
 "house": "Lords",
 "file": "committees/230-finance-bill-sub-committee.ics",
+"upcoming": 0
+},
+{
+"id": 864,
+"name": "Finance Bill: Programming Sub-Committee",
+"house": "Commons",
+"file": "committees/864-finance-bill-programming-sub-committee.ics",
 "upcoming": 0
 },
 {
