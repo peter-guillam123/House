@@ -1,7 +1,7 @@
 {
-"built": "2026-12-16",
+"built": "2026-12-17",
 "windowDays": 56,
-"sessions": 23,
+"sessions": 14,
 "all": "committees.ics",
 "committees": [
 {
@@ -205,7 +205,7 @@
 "name": "Energy Security and Net Zero Committee",
 "house": "Commons",
 "file": "committees/664-energy-security-and-net-zero-committee.ics",
-"upcoming": 1
+"upcoming": 0
 },
 {
 "id": 515,
@@ -289,7 +289,7 @@
 "name": "Health and Social Care Committee",
 "house": "Commons",
 "file": "committees/81-health-and-social-care-committee.ics",
-"upcoming": 1
+"upcoming": 0
 },
 {
 "id": 597,
@@ -366,7 +366,7 @@
 "name": "International Agreements Committee",
 "house": "Lords",
 "file": "committees/448-international-agreements-committee.ics",
-"upcoming": 1
+"upcoming": 0
 },
 {
 "id": 98,
@@ -485,14 +485,14 @@
 "name": "Northern Ireland Affairs Committee",
 "house": "Commons",
 "file": "committees/120-northern-ireland-affairs-committee.ics",
-"upcoming": 1
+"upcoming": 0
 },
 {
 "id": 769,
 "name": "Northern Ireland Scrutiny Committee",
 "house": "Lords",
 "file": "committees/769-northern-ireland-scrutiny-committee.ics",
-"upcoming": 1
+"upcoming": 0
 },
 {
 "id": 793,
@@ -562,14 +562,14 @@
 "name": "Public Administration and Constitutional Affairs Committee",
 "house": "Commons",
 "file": "committees/327-public-administration-and-constitutional-affairs-committee.ics",
-"upcoming": 0
+"upcoming": 1
 },
 {
 "id": 430,
 "name": "Public Services Committee",
 "house": "Lords",
 "file": "committees/430-public-services-committee.ics",
-"upcoming": 1
+"upcoming": 0
 },
 {
 "id": 821,
@@ -597,14 +597,14 @@
 "name": "Science and Technology Committee (Commons)",
 "house": "Commons",
 "file": "committees/135-science-and-technology-committee-commons.ics",
-"upcoming": 1
+"upcoming": 0
 },
 {
 "id": 136,
 "name": "Scottish Affairs Committee",
 "house": "Commons",
 "file": "committees/136-scottish-affairs-committee.ics",
-"upcoming": 1
+"upcoming": 0
 },
 {
 "id": 255,
@@ -674,7 +674,7 @@
 "name": "Transport Committee",
 "house": "Commons",
 "file": "committees/153-transport-committee.ics",
-"upcoming": 1
+"upcoming": 0
 },
 {
 "id": 158,
@@ -702,7 +702,7 @@
 "name": "Women and Equalities Committee",
 "house": "Commons",
 "file": "committees/328-women-and-equalities-committee.ics",
-"upcoming": 2
+"upcoming": 1
 },
 {
 "id": 164,
@@ -713,21 +713,11 @@
 }
 ],
 "events": [
-28276,
-28420,
-28547,
-28708,
-28742,
-28789,
-28957,
-28996,
+28948,
 29004,
-29009,
 29010,
 29024,
 29035,
-29050,
-29058,
 29070,
 29128,
 29129,
@@ -735,6 +725,7 @@
 29139,
 29148,
 29151,
-29162
+29162,
+29201
 ]
 }

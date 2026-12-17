@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//House//Committee calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Work of the Financial Conduct Authority · Treasury Committee
+X-WR-TIMEZONE:Europe/London
+BEGIN:VEVENT
+UID:house-committee-event-29201@house.peter-guillam123.github.io
+DTSTAMP:20270106T141500Z
+DTSTART:20270106T141500
+DTEND:20270106T163000
+SUMMARY:Work of the Financial Conduct Authority · Treasury Committee
+LOCATION:TBC
+DESCRIPTION:Oral evidence session\, Treasury Committee.\nWitnesses to be a
+ nnounced.\nhttps://api.parliament.uk/committees/events/29201
+URL:https://api.parliament.uk/committees/events/29201
+END:VEVENT
+END:VCALENDAR

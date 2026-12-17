@@ -5,20 +5,4 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:House · Northern Ireland Affairs Committee
 X-WR-TIMEZONE:Europe/London
-BEGIN:VEVENT
-UID:house-committee-event-28789@house.peter-guillam123.github.io
-DTSTAMP:20261216T091500Z
-DTSTART:20261216T091500
-DTEND:20261216T120000
-SUMMARY:Parades in Northern Ireland · Northern Ireland Affairs Committee
-LOCATION:The Boothroyd Room\, Portcullis House
-DESCRIPTION:Oral evidence session\, Northern Ireland Affairs Committee.\nW
- itnesses: Rt Hon Sir Chris Bryant MP (Northern Ireland Office)\; The Baro
- ness Anderson of Stoke-on-Trent (Northern Ireland Office)\; Linda Hamilto
- n (Northern Ireland Office)\; Professor Evelyn Collins (Parades Commissio
- n)\; Jon Boutcher (Police Service of Northern Ireland)\; Ryan Henderson (
- Police Service of Northern Ireland).\nhttps://api.parliament.uk/committee
- s/events/28789
-URL:https://api.parliament.uk/committees/events/28789
-END:VEVENT
 END:VCALENDAR
