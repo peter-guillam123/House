@@ -5,4 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:House · Scottish Affairs Committee
 X-WR-TIMEZONE:Europe/London
+BEGIN:VEVENT
+UID:house-committee-event-28663@house.peter-guillam123.github.io
+DTSTAMP:20270106T093000Z
+DTSTART:20270106T093000
+DTEND:20270106T113000
+SUMMARY:The financial regulation of political parties in Scotland · Scott
+ ish Affairs Committee
+LOCATION:TBC
+DESCRIPTION:Oral evidence session\, Scottish Affairs Committee.\nWitnesses
+  to be announced.\nhttps://api.parliament.uk/committees/events/28663
+URL:https://api.parliament.uk/committees/events/28663
+END:VEVENT
 END:VCALENDAR

@@ -31,6 +31,18 @@ DESCRIPTION:Oral evidence session\, Backbench Business Committee.\nWitness
 URL:https://api.parliament.uk/committees/events/29148
 END:VEVENT
 BEGIN:VEVENT
+UID:house-committee-event-28663@house.peter-guillam123.github.io
+DTSTAMP:20270106T093000Z
+DTSTART:20270106T093000
+DTEND:20270106T113000
+SUMMARY:The financial regulation of political parties in Scotland · Scott
+ ish Affairs Committee
+LOCATION:TBC
+DESCRIPTION:Oral evidence session\, Scottish Affairs Committee.\nWitnesses
+  to be announced.\nhttps://api.parliament.uk/committees/events/28663
+URL:https://api.parliament.uk/committees/events/28663
+END:VEVENT
+BEGIN:VEVENT
 UID:house-committee-event-29070@house.peter-guillam123.github.io
 DTSTAMP:20270106T100000Z
 DTSTART:20270106T100000
@@ -142,8 +154,9 @@ SUMMARY:The Online Safety Act: implementation and impact · Communications
   and Digital Committee
 LOCATION:To be confirmed
 DESCRIPTION:Oral evidence session\, Communications and Digital Committee.\
- nWitnesses to be announced.\nhttps://api.parliament.uk/committees/events/
- 29035
+ nWitnesses: Rt Hon Ian Murray MP (Department for Digital\, Culture\, Medi
+ a and Sport)\; Talitha Rowland (Department for Digital\, Culture\, Media 
+ and Sport).\nhttps://api.parliament.uk/committees/events/29035
 URL:https://api.parliament.uk/committees/events/29035
 END:VEVENT
 BEGIN:VEVENT
@@ -173,6 +186,18 @@ DESCRIPTION:Oral evidence session\, European Affairs Committee.\nWitnesses
  \, Media and Sport (DCMS)).\nhttps://api.parliament.uk/committees/events/
  29162
 URL:https://api.parliament.uk/committees/events/29162
+END:VEVENT
+BEGIN:VEVENT
+UID:house-committee-event-29243@house.peter-guillam123.github.io
+DTSTAMP:20270119T143000Z
+DTSTART:20270119T143000
+DTEND:20270119T153000
+SUMMARY:Oral evidence · Communications and Digital Committee
+LOCATION:To be confirmed
+DESCRIPTION:Oral evidence session\, Communications and Digital Committee.\
+ nWitnesses to be announced.\nhttps://api.parliament.uk/committees/events/
+ 29243
+URL:https://api.parliament.uk/committees/events/29243
 END:VEVENT
 BEGIN:VEVENT
 UID:house-committee-event-29128@house.peter-guillam123.github.io

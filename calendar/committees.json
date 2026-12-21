@@ -1,7 +1,7 @@
 {
-"built": "2026-12-20",
+"built": "2026-12-21",
 "windowDays": 56,
-"sessions": 14,
+"sessions": 16,
 "all": "committees.ics",
 "committees": [
 {
@@ -114,7 +114,7 @@
 "name": "Communications and Digital Committee",
 "house": "Lords",
 "file": "committees/170-communications-and-digital-committee.ics",
-"upcoming": 1
+"upcoming": 2
 },
 {
 "id": 402,
@@ -618,7 +618,7 @@
 "name": "Scottish Affairs Committee",
 "house": "Commons",
 "file": "committees/136-scottish-affairs-committee.ics",
-"upcoming": 0
+"upcoming": 1
 },
 {
 "id": 255,
@@ -727,6 +727,7 @@
 }
 ],
 "events": [
+28663,
 28948,
 29004,
 29010,
@@ -740,6 +741,7 @@
 29148,
 29151,
 29162,
-29201
+29201,
+29243
 ]
 }
