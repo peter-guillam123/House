@@ -1,7 +1,7 @@
 {
-"built": "2026-12-29",
+"built": "2026-12-30",
 "windowDays": 56,
-"sessions": 16,
+"sessions": 18,
 "all": "committees.ics",
 "committees": [
 {
@@ -44,7 +44,7 @@
 "name": "Business, Innovation, Science and Trade Committee",
 "house": "Commons",
 "file": "committees/365-business-innovation-science-and-trade-committee.ics",
-"upcoming": 0
+"upcoming": 1
 },
 {
 "id": 783,
@@ -478,7 +478,7 @@
 "name": "National Policy Statement for Data Centres Committee",
 "house": "Commons",
 "file": "committees/862-national-policy-statement-for-data-centres-committee.ics",
-"upcoming": 0
+"upcoming": 1
 },
 {
 "id": 832,
@@ -734,10 +734,12 @@
 29024,
 29035,
 29070,
+29119,
 29128,
 29129,
 29138,
 29139,
+29143,
 29148,
 29151,
 29162,

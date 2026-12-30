@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//House//Committee calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Royal Mail · Business\, Innovation\, Science and Trade Commi
+ ttee
+X-WR-TIMEZONE:Europe/London
+BEGIN:VEVENT
+UID:house-committee-event-29119@house.peter-guillam123.github.io
+DTSTAMP:20270105T143000Z
+DTSTART:20270105T143000
+DTEND:20270105T163000
+SUMMARY:Royal Mail · Business\, Innovation\, Science and Trade Committee
+LOCATION:The Grimond Room\, Portcullis House
+DESCRIPTION:Oral evidence session\, Business\, Innovation\, Science and Tr
+ ade Committee.\nWitnesses to be announced.\nhttps://api.parliament.uk/com
+ mittees/events/29119
+URL:https://api.parliament.uk/committees/events/29119
+END:VEVENT
+END:VCALENDAR
