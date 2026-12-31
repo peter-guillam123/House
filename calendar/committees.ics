@@ -12,7 +12,7 @@ DTSTART:20270105T111000
 DTEND:20270105T130000
 SUMMARY:Foundational Chemicals and Materials · Industry and Regulators Co
  mmittee
-LOCATION:To be confirmed
+LOCATION:Room 2\, Palace of Westminster
 DESCRIPTION:Oral evidence session\, Industry and Regulators Committee.\nWi
  tnesses: Professor Nilay Shah OBE\; Nick Bone (Salters’ Company).\nhttp
  s://api.parliament.uk/committees/events/29151
@@ -55,13 +55,29 @@ DESCRIPTION:Oral evidence session\, Scottish Affairs Committee.\nWitnesses
 URL:https://api.parliament.uk/committees/events/28663
 END:VEVENT
 BEGIN:VEVENT
+UID:house-committee-event-29051@house.peter-guillam123.github.io
+DTSTAMP:20270106T100000Z
+DTSTART:20270106T100000
+DTEND:20270106T113000
+SUMMARY:The Work of the Ministry of Housing\, Communities and Local Govern
+ ment · Housing\, Communities and Local Government Committee
+LOCATION:The Grimond Room\, Portcullis House
+DESCRIPTION:Oral evidence session\, Housing\, Communities and Local Govern
+ ment Committee.\nWitnesses: Jim McMahon MP (Ministry of Housing\, Communi
+ ties and Local Government)\; Will Garton (Ministry of Housing\, Communiti
+ es and Local Government)\; Suzie Clarke (Ministry of Housing\, Communitie
+ s and Local Government).\nhttps://api.parliament.uk/committees/events/290
+ 51
+URL:https://api.parliament.uk/committees/events/29051
+END:VEVENT
+BEGIN:VEVENT
 UID:house-committee-event-29070@house.peter-guillam123.github.io
 DTSTAMP:20270106T100000Z
 DTSTART:20270106T100000
 DTEND:20270106T110000
 SUMMARY:Regulatory sandboxes in financial services · Financial Services R
  egulation Committee
-LOCATION:To be confirmed
+LOCATION:Room 3\, Palace of Westminster
 DESCRIPTION:Oral evidence session\, Financial Services Regulation Committe
  e.\nWitnesses: Rt Hon Lucy Rigby KC MP (HM Treasury)\; Rohan Lee (HM Trea
  sury).\nhttps://api.parliament.uk/committees/events/29070
@@ -73,7 +89,7 @@ DTSTAMP:20270106T110000Z
 DTSTART:20270106T110000
 DTEND:20270106T120000
 SUMMARY:Multilateralism · International Relations and Defence Committee
-LOCATION:To be confirmed
+LOCATION:Room 2\, Palace of Westminster
 DESCRIPTION:Oral evidence session\, International Relations and Defence Co
  mmittee.\nWitnesses: Uma Kumaran MP (Foreign\, Commonwealth and Developme
  nt Office).\nhttps://api.parliament.uk/committees/events/29024
@@ -88,8 +104,8 @@ SUMMARY:Work of the Financial Conduct Authority · Treasury Committee
 LOCATION:The Grimond Room\, Portcullis House
 DESCRIPTION:Oral evidence session\, Treasury Committee.\nWitnesses: Nikhil
   Rathi (Financial Conduct Authority)\; Ashley Alder (Financial Conduct Au
- thority)\; Therese Chambers (The Financial Conduct Authority).\nhttps://a
- pi.parliament.uk/committees/events/29201
+ thority)\; Therese Chambers (Financial Conduct Authority).\nhttps://api.p
+ arliament.uk/committees/events/29201
 URL:https://api.parliament.uk/committees/events/29201
 END:VEVENT
 BEGIN:VEVENT
@@ -114,8 +130,10 @@ SUMMARY:Scrutiny of the draft National Policy Statement for Data Centres
  · National Policy Statement for Data Centres Committee
 LOCATION:The Grimond Room\, Portcullis House
 DESCRIPTION:Oral evidence session\, National Policy Statement for Data Cen
- tres Committee.\nWitnesses to be announced.\nhttps://api.parliament.uk/co
- mmittees/events/29143
+ tres Committee.\nWitnesses: Taylor Gese (Future of Technology Institute)\
+ ; Mr Steve Kelly (Gleeds LLP)\; Amit Singh (Mandala Partners)\; Daniel Bu
+ tler (Google)\; Ms Beatrice Barleon (EngineeringUK)\; James Meadway (Verd
+ ant).\nhttps://api.parliament.uk/committees/events/29143
 URL:https://api.parliament.uk/committees/events/29143
 END:VEVENT
 BEGIN:VEVENT

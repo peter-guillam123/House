@@ -1,7 +1,7 @@
 {
 "built": "2026-12-31",
 "windowDays": 56,
-"sessions": 18,
+"sessions": 19,
 "all": "committees.ics",
 "committees": [
 {
@@ -352,7 +352,7 @@
 "name": "Housing, Communities and Local Government Committee",
 "house": "Commons",
 "file": "committees/17-housing-communities-and-local-government-committee.ics",
-"upcoming": 0
+"upcoming": 1
 },
 {
 "id": 93,
@@ -733,6 +733,7 @@
 29010,
 29024,
 29035,
+29051,
 29070,
 29119,
 29128,

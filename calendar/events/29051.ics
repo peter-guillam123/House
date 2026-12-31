@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//House//Committee calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:The Work of the Ministry of Housing\, Communities and Local G
+ overnment · Housing\, Communities and Local Government Committee
+X-WR-TIMEZONE:Europe/London
+BEGIN:VEVENT
+UID:house-committee-event-29051@house.peter-guillam123.github.io
+DTSTAMP:20270106T100000Z
+DTSTART:20270106T100000
+DTEND:20270106T113000
+SUMMARY:The Work of the Ministry of Housing\, Communities and Local Govern
+ ment · Housing\, Communities and Local Government Committee
+LOCATION:The Grimond Room\, Portcullis House
+DESCRIPTION:Oral evidence session\, Housing\, Communities and Local Govern
+ ment Committee.\nWitnesses: Jim McMahon MP (Ministry of Housing\, Communi
+ ties and Local Government)\; Will Garton (Ministry of Housing\, Communiti
+ es and Local Government)\; Suzie Clarke (Ministry of Housing\, Communitie
+ s and Local Government).\nhttps://api.parliament.uk/committees/events/290
+ 51
+URL:https://api.parliament.uk/committees/events/29051
+END:VEVENT
+END:VCALENDAR
